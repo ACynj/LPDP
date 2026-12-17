@@ -13,9 +13,10 @@ function changes.
 Writes <preds dir>/<graph>.json
   {"queries": [{"h","r","split","cands": [{"t","logit","conf","hit"}...]}]}
 
-Usage: python3 05_kgc.py [graph ...] [--model distmult|transe|complex] [--data DIR] [--preds DIR]
+Usage: python3 05_kgc.py [graph ...] [--model distmult|transe|complex] [--data DIR] [--preds DIR] [--topk K]
       --data   processed data directory (default: data/processed, or the directory given by LPDP_PROC)
       --preds  output directory (default: <data>/preds for DistMult, <data>/preds_<model> for the other models)
+      --topk   candidates kept per query (default 5; the file records it as "topk" and lpdp.fit_calib reads it)
 """
 import argparse
 import json
@@ -35,6 +36,8 @@ ap.add_argument("--model", choices=["distmult", "transe", "complex"], default="d
 ap.add_argument("--data", default=os.environ.get("LPDP_PROC") or str(ROOT / "data/processed"))
 ap.add_argument("--preds", default=None)
 ap.add_argument("--lr", type=float, default=0.01, help="learning rate (default 0.01)")
+ap.add_argument("--topk", type=int, default=5,
+                help="candidates kept per query (default 5; larger values give a larger candidate pool for planning)")
 ARGS = ap.parse_args()
 PROC = Path(ARGS.data)
 PREDS = Path(ARGS.preds) if ARGS.preds else PROC / ("preds" if ARGS.model == "distmult" else f"preds_{ARGS.model}")
@@ -45,7 +48,7 @@ EPOCHS = 120
 LR = 0.01
 BATCH = 4096
 NEG = 8
-TOPK = 5
+TOPK = ARGS.topk
 SEED = 42
 VALID_PATIENCE = 10
 LR = ARGS.lr
@@ -200,7 +203,7 @@ def main(name, model):
     rate = hits / n_queries
     print(f"[{name}] top-1 hit rate (valid+test) = {rate:.4f} ({hits}/{n_queries})", flush=True)
     with open(PREDS / f"{name}.json", "w", encoding="utf-8") as f:
-        json.dump({"model": model, "hit_rate": rate, "queries": qout}, f, ensure_ascii=False)
+        json.dump({"model": model, "topk": TOPK, "hit_rate": rate, "queries": qout}, f, ensure_ascii=False)
     return rate
 
 

@@ -1,0 +1,28 @@
+$ /usr/bin/python3 05_kgc.py --model distmult --lr 0.01 --data /mnt/ssd/ynj/pro-chinese/lpdp-paper/data/processed_strict --preds /mnt/ssd/ynj/pro-chinese/lpdp-paper/data/processed_strict/preds
+[edu_dm] model=distmult lr=0.01 entities=90 rels=1 train=265 valid=15 test=12
+[edu_dm] best valid MRR=0.3608
+[edu_dm] top-1 hit rate (valid+test) = 0.7778 (21/27)
+[edu_geo] model=distmult lr=0.01 entities=88 rels=1 train=506 valid=11 test=7
+[edu_geo] best valid MRR=0.4163
+[edu_geo] top-1 hit rate (valid+test) = 0.8333 (15/18)
+[edu_phy] model=distmult lr=0.01 entities=124 rels=1 train=444 valid=18 test=25
+[edu_phy] best valid MRR=0.2716
+[edu_phy] top-1 hit rate (valid+test) = 0.7907 (34/43)
+[edu_pre] model=distmult lr=0.01 entities=196 rels=1 train=629 valid=39 test=31
+[edu_pre] best valid MRR=0.3315
+[edu_pre] top-1 hit rate (valid+test) = 0.7000 (49/70)
+[edu_course] model=distmult lr=0.01 entities=1511 rels=4 train=4568 valid=396 test=387
+[edu_course] best valid MRR=0.3553
+[edu_course] top-1 hit rate (valid+test) = 0.5913 (463/783)
+[edu_course_tc] model=distmult lr=0.01 entities=1511 rels=4 train=20516 valid=526 test=478
+[edu_course_tc] best valid MRR=0.4552
+[edu_course_tc] top-1 hit rate (valid+test) = 0.6882 (691/1004)
+[onet_job] model=distmult lr=0.01 entities=1038 rels=6 train=10075 valid=808 test=790
+[onet_job] best valid MRR=0.4870
+[onet_job] top-1 hit rate (valid+test) = 0.7484 (1196/1598)
+[onet_job35] model=distmult lr=0.01 entities=1047 rels=6 train=18149 valid=1824 test=1843
+[onet_job35] best valid MRR=0.5052
+[onet_job35] top-1 hit rate (valid+test) = 0.8238 (3021/3667)
+[esco_job] model=distmult lr=0.01 entities=15237 rels=4 train=65595 valid=8199 test=8200
+[esco_job] best valid MRR=0.2284
+[esco_job] top-1 hit rate (valid+test) = 0.6841 (11219/16399)

@@ -21,10 +21,20 @@ LPDP-SupplementaryData/
 │   │                                  validation and test query, with logit, softmax score and hit label
 │   ├── preds_transe/, preds_complex/, preds_distmult_lr01/   the same for TransE, ComplEx and
 │   │                                  DistMult with learning rate 0.1
+│   ├── preds_top20/                   the 20 highest-scoring candidates of DistMult (main setting) for the
+│   │                                  larger-candidate-pool experiment (Supplementary Table S11); the pool of
+│   │                                  10 candidates is the first ten of them (`05_kgc.py --topk 10` writes
+│   │                                  `preds_top10/`, which is not included because it is identical to that prefix)
 │   └── graphs_meta.json               entity, relation and triple counts of every graph
-├── data/processed_lr50/          the low-resource split (training/validation/test = 5:2.5:2.5) with its
-│   └── graphs/, splits/, preds/, graphs_meta.json   own splits and DistMult predictions
-└── results/tables/               result tables (section 4); one sub-directory per experiment variant
+├── results/tables/               result tables (section 4); one sub-directory per experiment variant
+
+LPDP-SupplementaryData-variants.zip (second archive, because one file must not exceed 50 MB):
+└── data/
+    ├── processed_lr50/           the low-resource split (training/validation/test = 5:2.5:2.5) with its
+    │   └── graphs/, splits/, preds/, graphs_meta.json   own splits and DistMult predictions
+    └── processed_strict/         the leakage-controlled split (validation and test triples implied by the
+        └── graphs/, splits/, preds/, graphs_meta.json   training graph moved to the training set); graphs_meta.json
+                                                         records the moved counts under 'implied_moved'
 ```
 
 Graph names used in the files and in the article:
@@ -66,6 +76,10 @@ All scripts locate their inputs and outputs relative to their own position (`../
 | `15_rl_baseline.py` | REINFORCE agent on the selection sub-problem, with the same budget as the metaheuristics (`main`, optional number of processes; `summary`). |
 | `16_calibration_methods.py` | Comparison of rank-bucket, Platt and isotonic calibration: calibration errors and the plans obtained with each calibrator. |
 | `17_variant_pipeline.py` | Robustness experiments: the low-resource split (`lr50`) and other completion models (`transe`, `complex`, `distmult_lr01`); each variant runs steps 1–3, 9–10 and 13 with the redirected paths. |
+| `17_variant_pipeline.py` (continued) | `top10` and `top20` run the main experiment with larger candidate pools (`results/tables/top10/`, `top20/`); `strict` runs it on the leakage-controlled split (`data/processed_strict/`, `results/tables/strict/`). `--skip-train` reuses existing data and predictions. |
+| `20_published_baselines.py` | Planning methods from the literature on the plan graphs of the main experiment: exact minimum makespan by integer programming, critical-path list scheduling, ant colony optimization over prerequisite-respecting sequences and the longest single path (`results/tables/published/`; Table 4 and Supplementary Table S13). |
+| `22_text_details.py` | Prints the per-instance statistics quoted in the text that the summary tables do not hold (refilling in recovery; realized hit rate of the selected completed edges by candidate rank). |
+| `21_rerun_all.sh` | Runs the whole pipeline: `A` all experiments that do not measure time, `B` the timing experiments (on an otherwise idle machine), `variants` the robustness experiments. |
 | `18_lr_selection.py` | Collects the validation mean reciprocal rank of every trained model from the training logs (`results/tables/lr_selection/logs/`) and writes `lr_selection.csv`. |
 | `08_figures.py` | Plots the result tables. `--sr DIR` writes the data figures of the article (Figs. 2–4) as vector PDF and 600 dpi PNG; `--zh` writes the figures of the Chinese version. |
 
@@ -77,7 +91,7 @@ Python 3.10.12, NumPy 2.2.6, SciPy 1.15.3 (`scipy.optimize.milp` with HiGHS for 
 pip install numpy==2.2.6 scipy==1.15.3 torch==2.13.0 matplotlib==3.10.9
 ```
 
-The results in the article were obtained on an AMD EPYC 9654 processor with 503 GB of memory and no GPU, as sequential single processes (except where a process count is given). Steps 1–17 take about 32 minutes on this machine; the REINFORCE baseline takes about 2 minutes, the comparison of calibration methods about 13 minutes and each robustness variant 3–10 minutes including training.
+The results in the article were obtained on an AMD EPYC 9654 processor with 503 GB of memory and no GPU, as sequential single processes (except where a process count is given). Steps 1–17 take about 35 minutes on this machine; the REINFORCE baseline takes about 2 minutes, the comparison of calibration methods about 1 minute and each robustness variant 2–10 minutes including training. The times of all steps grow considerably when other experiments run at the same time.
 
 ### Original data (needed for step 1 only)
 
@@ -90,7 +104,7 @@ Step 1 reads the original data files, which are distributed by their publishers 
 | `onet/db_30_0_text/{Skills,Knowledge,Abilities,Content Model Reference,Related Occupations,Job Zones}.txt` | O*NET 30.0 database, text version, https://www.onetcenter.org/db_releases.html |
 | `esco/{occupations_en,occupationSkillRelations_en,broaderRelationsSkillPillar_en}.csv` | ESCO occupation and skill classification, English CSV export, https://esco.ec.europa.eu |
 
-Steps 2–21 need only `data/` and `results/tables/`.
+Steps 2–26 need only `data/` and `results/tables/`.
 
 ### Reproduction steps
 
@@ -115,10 +129,15 @@ Run the commands from the root of the archive. The times are those of a rerun on
 | 15 | `python3 code/13_selection_gain.py 1` | `budget_B1/selection_gain*.csv` | 174 s |
 | 16 | `python3 code/12_case_study.py` | `case_study.csv` | 1 s |
 | 17 | `python3 code/15_rl_baseline.py main 40` | `rl_detail.csv`, `rl_summary.csv` | 2 min |
-| 18 | `python3 code/16_calibration_methods.py` | `calibration_methods.csv`, `calibration_methods_instances.csv`, `calibration_methods_summary.csv` | 13 min |
+| 18 | `python3 code/16_calibration_methods.py` | `calibration_methods.csv`, `calibration_methods_instances.csv`, `calibration_methods_summary.csv` | 1 min |
 | 19 | `python3 code/17_variant_pipeline.py lr50` | `lr50/` (main comparison, calibration, random seeds, selection gain, recovery) and `data/processed_lr50/` | 10 min |
 | 20 | `python3 code/17_variant_pipeline.py transe`, then `complex` and `distmult_lr01` | `transe/`, `complex/`, `distmult_lr01/` (same tables) and `data/processed/preds_<model>/` | 3–6 min each |
 | 21 | `python3 code/18_lr_selection.py` and `python3 code/08_figures.py --sr figures` | `lr_selection.csv`; Figs. 2–4 in `figures/` | 5 s |
+| 22 | `python3 code/05_kgc.py --topk 20 --preds data/processed/preds_top20`, then `python3 code/17_variant_pipeline.py top10 --skip-train` and `python3 code/17_variant_pipeline.py top20 --skip-train` (the pool of 10 is the first ten candidates of the same file) | `data/processed/preds_top20/`, `top10/` and `top20/` (main comparison, calibration, random seeds, selection gain, recovery) | 19 min and 15–25 min |
+| 23 | `LPDP_PREDS=../data/processed/preds_top20 LPDP_TABLES=../results/tables/top20 python3 code/16_calibration_methods.py` | `top20/calibration_methods*.csv` (the three calibrators on the pool of 20) | 2 min |
+| 24 | `python3 code/17_variant_pipeline.py strict` | `data/processed_strict/`, `strict/` (same tables as step 19) | 4 min |
+| 25 | `python3 code/20_published_baselines.py 3` | `published/scheduling*.csv`, `published/paths*.csv`, `published/aco.csv` | 2 min |
+| 26 | `python3 code/22_text_details.py` | printed statistics quoted in the text (recovery detail; hit rate by rank) | 1 min |
 
 The last argument of steps 6–8 and 17 is the number of worker processes; it only changes the running time. Step 21 reads the training logs in `results/tables/lr_selection/logs/`, which are the logs of step 2 and of the trainings of step 20.
 
@@ -134,7 +153,8 @@ The last argument of steps 6–8 and 17 is the number of worker processes; it on
 | Completion model (DistMult, main experiments) | embedding dimension 64, Adagrad, learning rate 0.01, batch size 4096, 8 negative samples per positive example, at most 120 epochs, seed 42; the mean reciprocal rank on the validation queries (at most 400) is computed every 5 epochs and training stops when it has not improved for 10 consecutive evaluations |
 | Other completion models | TransE and ComplEx with the same protocol; DistMult additionally with learning rate 0.1. The learning rate of each model was chosen from 0.01 and 0.1 by the mean validation mean reciprocal rank over the nine graphs (`lr_selection.csv`): 0.01 for TransE, 0.1 for ComplEx and DistMult. The main experiments keep the pre-specified rate 0.01 of DistMult. |
 | Low-resource split | training/validation/test = 5:2.5:2.5 (seed 42), DistMult with learning rate 0.01 retrained |
-| Candidate pool | top-5 candidates of each query |
+| Candidate pool | top-5 candidates of each query; top-10 and top-20 in the larger-pool experiment (Supplementary Table S11) |
+| Data split | random 8:1:1 (seed 42); leakage-controlled split with the validation and test triples implied by the training graph moved to the training set (`04_build_all.py --strict`, Supplementary Table S12) |
 | Confidence calibration | rank buckets: empirical hit rate of each rank among the validation candidates of the planning relations (the prerequisite and requirement relations used for planning), with Laplace smoothing; compared with Platt scaling and isotonic regression on the logit, fitted on the same candidates |
 | Random selection | 100 seeds (0–99); each seed plans every goal once |
 | Genetic algorithm | population 50, 200 generations, mutation rate 0.2, tournament size 2; 5 seeds (0–4) |
@@ -152,6 +172,7 @@ The last argument of steps 6–8 and 17 is the number of worker processes; it on
 | Table 1 | `graphs_meta.json` (entities, relations, triples); `data/processed/preds/<graph>.json`, key `hit_rate` (top-1 hit rate); `realgraph_cost.csv`, column `avg_plan_ms` (planning time) |
 | Table 2 | `main_comparison.csv` (K = 3; rows `LPDP` and `LPDP-uncalibrated`: within-budget rate, R, hit rate, semesters); `random_seeds_summary.csv` (mean, s.d. and two-sided Monte Carlo P of random selection) |
 | Table 3 | `metaheuristic_summary.csv` (objective, hit rate, semesters); `metaheuristic_timing.csv` (time per run) |
+| Table 4 | `published/scheduling_summary.csv` (B = 4: mean makespan of LPDP, critical-path list scheduling and the exact minimum; B = 0 in Supplementary Table S13), `published/paths_summary.csv` (single path: coverage and length; mean makespan of the ant colony sequences) |
 | Fig. 1 | Schematic of the method; no data |
 | Fig. 2 | `calibration.csv`, columns `p_calib_k` (calibrated confidence of rank k) and `test_hit_k` (hit rate of rank k on the test set), k = 1–5, for `onet_job`, `edu_course_tc` and `esco_job` |
 | Fig. 3 | `scaling.csv`, columns `plan_size`, `time_inc_ms`, `time_full_ms` |
@@ -166,6 +187,9 @@ The last argument of steps 6–8 and 17 is the number of worker processes; it on
 | Supplementary Table S8 | `calibration_methods.csv` (ECE, Brier score, hit rate of the plans and P against random selection for every calibrator); `calibration_methods_summary.csv` (instance-level comparison with rank-bucket calibration) |
 | Supplementary Table S9 | `lr50/calibration.csv` (top-1 hit rates), `lr50/main_comparison.csv`, `lr50/random_seeds_summary.csv`, `lr50/selection_gain_summary.csv` |
 | Supplementary Table S10 | the same files in `transe/`, `complex/` and `distmult_lr01/` |
+| Supplementary Table S11 | `top10/` and `top20/` (the files listed for Table 2 and Supplementary Table S9); last block: `top20/calibration_methods.csv`, rows `isotonic` |
+| Supplementary Table S12 | `strict/` (the same files); `data/processed_strict/graphs_meta.json`, key `implied_moved` (triples moved to the training set) |
+| Supplementary Table S13 | `published/scheduling_summary.csv` and `published/scheduling.csv` (B = 4 and B = 0: makespans, lower bound, M*, solving time); `published/aco.csv` (makespan of every ant colony run) |
 | Results, REINFORCE baseline | `rl_summary.csv` (objective, R, hit rate, time; columns `eq`, `better`, `worse`), `rl_detail.csv` (every run) |
 | Results, comparison with the exact solution | `ilp_comparison.csv` |
 | Results, makespan against the layered packing length M* | `makespan_bound.csv` |
@@ -173,6 +197,7 @@ The last argument of steps 6–8 and 17 is the number of worker processes; it on
 | Results, sensitivity to the horizon | `D_sensitivity.csv` |
 | Results, tuning and convergence of the metaheuristics | `metaheuristic_tuning.csv`; `metaheuristic_detail.csv` (column `budget`: number of solution constructions) |
 | Results, per-instance selection gain | `selection_gain.csv`; `random_seeds_long.csv` (result of every seed on every goal) |
+| Results, recovery detail and hit rate by rank | printed by `22_text_details.py` |
 | Methods, choice of the learning rate | `lr_selection.csv` and the training logs in `lr_selection/logs/` |
 
 Values in the article are rounded from the full-precision values in these files. All text labels in the scripts and in the tables are in English.

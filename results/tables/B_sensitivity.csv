@@ -1,9 +1,9 @@
 graph,B,avg_R,avg_cmpR,avg_makespan,avg_edges
-edu_course_tc,0,1.0,,23.47,547.4
-edu_course_tc,2,0.991,0.5,26.63,687.6
-edu_course_tc,4,0.98,0.51,27.47,736.6
-edu_course_tc,6,0.976,0.487,28.23,794.8
-edu_course_tc,8,0.976,0.506,28.47,810.4
+edu_course_tc,0,1.0,,21.0,543.0
+edu_course_tc,2,0.991,0.5,22.93,684.6
+edu_course_tc,4,0.98,0.51,23.63,733.6
+edu_course_tc,6,0.976,0.487,24.27,791.8
+edu_course_tc,8,0.976,0.506,24.43,807.5
 onet_job,0,1.0,,4.53,9.7
 onet_job,2,0.841,0.517,5.27,11.6
 onet_job,4,0.764,0.454,5.73,13.2

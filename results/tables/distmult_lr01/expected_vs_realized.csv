@@ -7,7 +7,7 @@ edu_phy,LPDP,9,0.672,0.231,0.441
 edu_phy,LPDP-uncalibrated,9,0.015,0.231,-0.217
 edu_pre,LPDP,22,0.585,0.61,-0.025
 edu_pre,LPDP-uncalibrated,22,0.014,0.61,-0.596
-edu_course,LPDP,26,0.507,0.298,0.209
+edu_course,LPDP,26,0.504,0.298,0.206
 edu_course,LPDP-uncalibrated,26,0.003,0.317,-0.315
 edu_course_tc,LPDP,30,0.924,0.714,0.21
 edu_course_tc,LPDP-uncalibrated,30,0.003,0.781,-0.778

@@ -37,7 +37,7 @@ TAB = Path(os.environ.get("LPDP_TABLES") or Path(__file__).resolve().parent.pare
 TAB.mkdir(parents=True, exist_ok=True)
 exp = import_module("07_experiments")          # GRAPHS, D, B, sample_targets, cmp_hit_rate (same sampling as the main experiment)
 K = 3
-TOPK = 5
+TOPK = 5            # candidates per query; set per graph in main() from the prediction file
 
 
 def pava(y, w):
@@ -132,8 +132,10 @@ def compare_with_random(name, lp_rows, S=100):
     hit_lp = sum(lp[t]["hit"] for t in tg) / len(tg)
     mean = sum(hit_s) / len(hit_s)
     std = (sum((x - mean) ** 2 for x in hit_s) / (len(hit_s) - 1)) ** 0.5
-    ge = sum(1 for x in hit_s if x >= hit_lp)
-    le = sum(1 for x in hit_s if x <= hit_lp)
+    # tolerance 1e-4: the random runs are read from random_seeds_long.csv, whose hit rates are rounded to four decimals,
+    # so a tie in the reported precision must count as a tie and not be decided by rounding
+    ge = sum(1 for x in hit_s if x >= hit_lp - 1e-4)
+    le = sum(1 for x in hit_s if x <= hit_lp + 1e-4)
     p2 = min(1.0, 2 * min((1 + ge) / (len(hit_s) + 1), (1 + le) / (len(hit_s) + 1)))
     diff, win, tie, loss = [], 0, 0, 0
     for t in tg:
@@ -163,8 +165,10 @@ def write(rows, name):
 
 def main():
     rows, inst = [], []
+    global TOPK
     for name, kind in exp.GRAPHS:
         meta, triples, preds = load(name)
+        TOPK = int(preds.get("topk", 5))           # rank buckets follow the candidate pool of the predictions
         rels = CHAIN_RELS if kind == "chain" else COVER_RELS
         pool = set(triples["train"] + triples["valid"] + triples["test"])
         obs = {(g, r) for g, rel, r in triples["train"] if rel in COVER_RELS}
@@ -173,7 +177,8 @@ def main():
         cals = {"raw": None, "rank-bucket": RankBucket().fit(zv, yv, kv),
                 "platt": Platt().fit(zv, yv), "isotonic": Isotonic().fit(zv, yv)}
         set_calib(name, fit_calib(preds))
-        assert np.allclose(cals["rank-bucket"](np.zeros(5), np.arange(5)), lpdp.CALIB[name]), name
+        assert np.allclose(cals["rank-bucket"](np.zeros(len(lpdp.CALIB[name])), np.arange(len(lpdp.CALIB[name]))),
+                           lpdp.CALIB[name]), name
         targets = exp.sample_targets(triples, kind, 30)
         for cname, cal in cals.items():
             lpdp.CALIB_FN = None if cname in ("raw", "rank-bucket") else \

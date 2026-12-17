@@ -1,0 +1,4 @@
+comparison,scope,n_instances,higher,equal,lower,wilcoxon_p
+raw vs rank-bucket,all,261,45,194,22,0.0002
+platt vs rank-bucket,all,261,38,182,41,0.5592
+isotonic vs rank-bucket,all,261,43,183,35,0.0662

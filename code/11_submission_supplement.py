@@ -147,8 +147,9 @@ def write_seed_summary(rows):
         mean = sum(hit_s) / len(hit_s)
         std = (sum((x - mean) ** 2 for x in hit_s) / (len(hit_s) - 1)) ** 0.5
         R_mean = sum(R_s) / len(R_s)
-        ge = sum(1 for x in hit_s if x >= hit_lp)      # runs in which random selection is not lower than LPDP
-        le = sum(1 for x in hit_s if x <= hit_lp)      # runs in which random selection is not higher than LPDP
+        # tolerance 1e-4: hit rates that agree in the reported precision count as a tie on both sides
+        ge = sum(1 for x in hit_s if x >= hit_lp - 1e-4)      # runs in which random selection is not lower than LPDP
+        le = sum(1 for x in hit_s if x <= hit_lp + 1e-4)      # runs in which random selection is not higher than LPDP
         n = len(hit_s)
         p_hi = (1 + ge) / (n + 1)                      # significance of LPDP being higher
         p_lo = (1 + le) / (n + 1)                      # significance of LPDP being lower
@@ -189,17 +190,19 @@ def write_seed_summary(rows):
         w.writerows(summary)
 
 
-def run_calibration(topk=5, bins=10, rels=PLANNING_RELS):
+def run_calibration(topk=None, bins=10, rels=PLANNING_RELS):
     """Rank-bucket calibration of the planning relations (the relations whose completed edges can enter a plan).
 
     The calibrator of lpdp.fit_calib is fitted on the validation candidates of these relations; the table compares
     its values with the hit rates observed on the test candidates of the same relations, rank by rank, and gives the
     ECE and the Brier score before (softmax confidence, 10 equal-width bins) and after calibration. The top-1 hit
     rate of the completion model is reported over all queries. ECE after calibration = |validation hit rate -
-    test hit rate| of each rank, weighted by the number of test candidates of that rank."""
+    test hit rate| of each rank, weighted by the number of test candidates of that rank. `topk` defaults to the
+    number of candidates per query stored with the predictions."""
     rows = []
     for name, _ in GRAPHS:
         preds = load(name)[2]
+        topk = topk or int(preds.get("topk", 5))
         vh, vc, th, tc = [0] * topk, [0] * topk, [0] * topk, [0] * topk
         raw_conf, raw_hit = [], []
         all_v, all_t = [0, 0], [0, 0]                 # top-1 hits and counts over all relations

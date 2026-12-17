@@ -48,15 +48,18 @@ PLANNING_RELS = CHAIN_RELS | COVER_RELS
 
 # ---------------- Confidence calibration (rank-bucket empirical hit rate, estimated on validation queries) ----------------
 
-CALIB = {}  # graph name -> [p1..p5] (empirical hit rate of each top-k rank on the validation set)
+CALIB = {}  # graph name -> [p1, .., p_topk] (empirical hit rate of each candidate rank on the validation set)
 CALIB_FN = None  # optional hook CALIB_FN(graph, rank, candidate) -> (calibrated confidence, raw confidence)
                  # (used by 16_calibration_methods.py to plan with another calibrator)
 
 
-def fit_calib(preds, topk=5, rels=PLANNING_RELS):
+def fit_calib(preds, topk=None, rels=PLANNING_RELS):
     """Rank-bucket calibration: conf(rank=k) = hit rate of the candidate at rank k among the validation queries
     of the planning relations (the relations whose completed edges can enter a plan; `rels` narrows or widens the
-    set). Returns a list."""
+    set). `topk` defaults to the number of candidates per query stored with the predictions (5 in the main
+    experiment; larger candidate pools are produced with 05_kgc.py --topk). Returns a list."""
+    if topk is None:
+        topk = int(preds.get("topk", 5))
     hits = [0] * topk
     cnt = [0] * topk
     for q in preds["queries"]:
@@ -306,6 +309,28 @@ def layering(P, needed):
     return lvl, succ, pred, cycles
 
 
+
+def _prune_to_target(P2, needed, target):
+    """Plan graph after cycle removal, restricted to the nodes from which the target is still reachable.
+    A node whose every path to the target led through a removed cycle edge is no longer needed for the goal and
+    is dropped from the plan. Returns (needed, lvl, succ, pred) in the same form as layering()."""
+    lvl, succ, pred, _ = layering(P2, needed)
+    if target not in needed:
+        return set(needed), lvl, succ, pred
+    anc, stack = {target}, [target]
+    while stack:
+        v = stack.pop()
+        for u in pred.get(v, ()):
+            if u not in anc:
+                anc.add(u)
+                stack.append(u)
+    if anc == set(needed):
+        return set(needed), lvl, succ, pred
+    lvl = {v: lvl[v] for v in anc}
+    succ = defaultdict(set, {v: succ[v] & anc for v in anc})
+    pred = defaultdict(set, {v: pred[v] & anc for v in anc})
+    return anc, lvl, succ, pred
+
 def min_makespan(P, needed, K):
     """Optimal makespan of layered packing: M* = sum over levels l of ceil(w_l / K)."""
     lvl, _, _, _ = layering(P, needed)
@@ -385,7 +410,7 @@ def plan_chain(P, P_obs, Q, cand, target, D, B, K, T=None, mode="calib", seed=0,
     removed = break_cycles(P2, needed)
     if stats is not None:
         stats["cycle_edges"] = len(removed)
-    lvl, succ2, pred2, _ = layering(P2, needed)
+    needed, lvl, succ2, pred2 = _prune_to_target(P2, needed, target)
     # M* = sum over levels of ceil(w_l/K): levels are already computed, so count the layer widths directly (same result as min_makespan, without a second layering)
     width = defaultdict(int)
     for v in needed:
@@ -403,29 +428,46 @@ def plan_chain(P, P_obs, Q, cand, target, D, B, K, T=None, mode="calib", seed=0,
     def _key(v):
         return (lvl[v], -minconf[v], -unlock[v], v)
 
+    # Critical-path priority: bot[v] is the length of the longest chain of successors of v inside the plan.
+    bot = {}
+    for v in sorted(needed, key=lambda x: (-lvl[x], x)):          # decreasing level = reverse topological order
+        bot[v] = max((bot[w] + 1 for w in succ2.get(v, ()) if w in needed), default=0)
+
+    def _key_cp(v):
+        return (-bot[v], lvl[v], -minconf[v], -unlock[v], v)
+
     # Semester-by-semester scheduling: the ready set holds the nodes whose prerequisites are all placed in earlier
     # semesters; the first K nodes by (level, observed first, confidence descending, unlock count) are taken.
     # The ready set is maintained through the count of unscheduled prerequisites, O((|V|+|E|) log|V|), which is
     # equivalent to scanning all unscheduled nodes every semester but avoids the O(|V|^2/K) repeated scans.
-    plan = {}
-    pend = {v: len(pred2.get(v, ())) for v in needed}
-    ready = sorted((v for v in needed if pend[v] == 0), key=_key)
-    for s in range(1, T + 1):
-        if target in plan:
-            break
-        if not ready:
-            break
-        take, ready = ready[:K], ready[K:]
-        for v in take:
-            plan[v] = s
-        newly = []
-        for v in take:
-            for w in succ2.get(v, ()):
-                pend[w] -= 1
-                if pend[w] == 0:
-                    newly.append(w)
-        if newly:
-            ready = sorted(ready + newly, key=_key)
+    def _schedule(key):
+        plan = {}
+        pend = {v: len(pred2.get(v, ())) for v in needed}
+        ready = sorted((v for v in needed if pend[v] == 0), key=key)
+        for s in range(1, T + 1):
+            if target in plan:
+                break
+            if not ready:
+                break
+            take, ready = ready[:K], ready[K:]
+            for v in take:
+                plan[v] = s
+            newly = []
+            for v in take:
+                for w in succ2.get(v, ()):
+                    pend[w] -= 1
+                    if pend[w] == 0:
+                        newly.append(w)
+            if newly:
+                ready = sorted(ready + newly, key=key)
+        return plan
+
+    # Two list schedules of the same graph: level first (the one bounded by M*, Proposition 2) and critical path
+    # first (shorter when the levels are wide); the shorter schedule is kept, so the bound still holds.
+    plan = _schedule(_key)
+    plan_cp = _schedule(_key_cp)
+    if plan_cp and (not plan or max(plan_cp.values()) < max(plan.values())):
+        plan = plan_cp
     edges = [(u, v) for (u, v), c in P2.items()
              if u in plan and v in plan and plan[u] < plan[v]]
     cmp_edges = [e for e in edges if e not in P_obs]
@@ -560,7 +602,7 @@ def _legacy_recover_chain(P, P_obs, Q, cand, target, D, B, K, T, plan, failed, s
         if u not in needed:
             needed.add(u)
     break_cycles(P2, needed)
-    lvl, succ3, pred3, _ = layering(P2, needed)
+    needed, lvl, succ3, pred3 = _prune_to_target(P2, needed, target)
     frozen = {v: plan[v] for v in plan if v in needed}
     cur_sem = max(frozen.values()) if frozen else 0
     plan2 = dict(frozen)
@@ -617,42 +659,56 @@ def _legacy_recover_cover(Q, cand, target, B, K, T, plan, failed, seed=0):
 REFILL_MIN_CONF = 0.5
 
 
-def _schedule_after_frozen(P2, nodes, frozen, K, T):
+def _schedule_after_frozen(P2, nodes, frozen, K, T, target=None):
     """The frozen nodes ({node: semester} of the executed semesters) keep their semesters; the other nodes are
     scheduled semester by semester into the remaining slots with the second-stage sort key
-    (level, -min in-edge confidence, -unlock count, id). Returns {node: semester}."""
+    (level, -min in-edge confidence, -unlock count, id). With target, the nodes are restricted to those from which
+    the target is reachable after cycle removal (as in plan_chain). Returns {node: semester}."""
     break_cycles(P2, nodes)
-    lvl, succ, pred, _ = layering(P2, nodes)
+    if target is None:
+        lvl, succ, pred, _ = layering(P2, nodes)
+    else:
+        nodes, lvl, succ, pred = _prune_to_target(P2, nodes, target)
     minconf = {v: 1.0 for v in nodes}
     for (u, v), c in P2.items():
         if u in nodes and v in nodes and c < minconf[v]:
             minconf[v] = c
     unlock = {v: sum(1 for w in succ.get(v, ()) if w in nodes) for v in nodes}
+    bot = {}
+    for v in sorted(nodes, key=lambda x: (-lvl[x], x)):          # critical-path priority (see plan_chain)
+        bot[v] = max((bot[w] + 1 for w in succ.get(v, ()) if w in nodes), default=0)
     start = max(frozen.values(), default=0) + 1
-    sem = dict(frozen)
-    todo = set(nodes) - set(sem)
-    fr_pred = {v: [sem[u] for u in pred.get(v, ()) if u in sem] for v in todo}
-    pend = {v: len(pred.get(v, ())) - len(fr_pred[v]) for v in todo}
-    ready_at = {v: max(start, 1 + max(fr_pred[v])) if fr_pred[v] else start for v in todo}
-    heap = [(ready_at[v], v) for v in todo if pend[v] == 0]
-    heapq.heapify(heap)
-    ready = []
-    for s in range(start, T + 1):
-        if not todo:
-            break
-        while heap and heap[0][0] <= s:
-            ready.append(heapq.heappop(heap)[1])
-        ready.sort(key=lambda v: (lvl[v], -minconf[v], -unlock[v], v))
-        take, ready = ready[:K], ready[K:]
-        for v in take:
-            sem[v] = s
-            todo.discard(v)
-            for w in succ.get(v, ()):
-                if w in pend:
-                    pend[w] -= 1
-                    if pend[w] == 0:
-                        heapq.heappush(heap, (max(s + 1, ready_at[w]), w))
-    return sem
+    fr_pred = {v: [frozen[u] for u in pred.get(v, ()) if u in frozen] for v in nodes if v not in frozen}
+
+    def _run(key):
+        sem = dict(frozen)
+        todo = set(nodes) - set(sem)
+        pend = {v: len(pred.get(v, ())) - len(fr_pred[v]) for v in todo}
+        ready_at = {v: max(start, 1 + max(fr_pred[v])) if fr_pred[v] else start for v in todo}
+        heap = [(ready_at[v], v) for v in todo if pend[v] == 0]
+        heapq.heapify(heap)
+        ready = []
+        for s in range(start, T + 1):
+            if not todo:
+                break
+            while heap and heap[0][0] <= s:
+                ready.append(heapq.heappop(heap)[1])
+            ready.sort(key=key)
+            take, ready = ready[:K], ready[K:]
+            for v in take:
+                sem[v] = s
+                todo.discard(v)
+                for w in succ.get(v, ()):
+                    if w in pend:
+                        pend[w] -= 1
+                        if pend[w] == 0:
+                            heapq.heappush(heap, (max(s + 1, ready_at[w]), w))
+        return sem
+
+    # as in plan_chain: the shorter of the level-first and the critical-path-first schedule
+    sem_a = _run(lambda v: (lvl[v], -minconf[v], -unlock[v], v))
+    sem_b = _run(lambda v: (-bot[v], lvl[v], -minconf[v], -unlock[v], v))
+    return sem_b if sem_b and max(sem_b.values()) < max(sem_a.values()) else sem_a
 
 
 def recover_chain(P, P_obs, Q, cand, target, D, B, K, T, cur, failed, bad, frozen=None,
@@ -699,7 +755,7 @@ def recover_chain(P, P_obs, Q, cand, target, D, B, K, T, cur, failed, bad, froze
     for u, v, c in chosen:
         P2[(u, v)] = c
     needed, _, _ = _plan_nodes(P, P_obs, Q, target, D, [u for u, v, c in chosen])
-    sem = _schedule_after_frozen(P2, set(needed) | set(frozen), frozen, K, T)
+    sem = _schedule_after_frozen(P2, set(needed) | set(frozen), frozen, K, T, target=target)
     ok = target in sem
     plan = {v: s for v, s in sem.items() if s <= sem[target]} if ok else dict(sem)
     edges = [(u, v) for (u, v) in P2 if u in plan and v in plan and plan[u] < plan[v]]
@@ -764,14 +820,17 @@ def incremental_replan(P, P_obs, Q, target, D, K, T=None, plan=None, new_edges=(
         for e in (plan_edges or ()):
             Pb.setdefault(e, 1.0)
         break_cycles(Pb, needed0)
-        lvl0 = layering(Pb, needed0)[0]
+        needed0, lvl0 = _prune_to_target(Pb, needed0, target)[:2]
         t_state = time.time() - t0
     # after the update: node set and cycle-free graph, consistent with plan_chain(P2, ...)
     needed2, _, _ = _plan_nodes(P2, P_obs, Q, target, D)
     P2b = dict(P2)
     break_cycles(P2b, needed2)
-    lvl2, succ2, pred2, _ = layering(P2b, needed2)
+    needed2, lvl2, succ2, pred2 = _prune_to_target(P2b, needed2, target)
     affected = {v for v in needed2 if v not in plan or v not in needed0 or lvl2.get(v) != lvl0.get(v)}
+    # A newly arrived edge (u, v) obliges v to follow u even when the level of v does not change and v was
+    # already scheduled (possibly in the same semester as u): the nodes that new edges point to are affected.
+    affected |= {v for u, v, cc, cr in new_edges if (u, v) in P2b and v in needed2}
     stack = list(affected)
     while stack:
         for w in succ2.get(stack.pop(), ()):
@@ -781,41 +840,52 @@ def incremental_replan(P, P_obs, Q, target, D, K, T=None, plan=None, new_edges=(
     if T is None:
         T = len(needed2) + len(affected) + 5
     frozen = {v: plan[v] for v in plan if v not in affected and v in needed2}
-    sem = dict(frozen)
     frozen_cnt = defaultdict(int)
     for v, s in frozen.items():
         frozen_cnt[s] += 1
-    todo = set(needed2) - set(sem)
-    # Readiness rule: an affected node v can be placed in semester s iff all its frozen prerequisites are in
-    # semesters < s and all its affected prerequisites have been placed in semesters < s.
-    # ready_at[v] = 1 + max(semester of the frozen prerequisites) (1 if there is none); pend[v] = number of
-    # affected prerequisites not yet scheduled
-    ready_at, pend = {}, {}
-    for v in todo:
-        fr = [sem[u] for u in pred2.get(v, ()) if u in sem]
-        ready_at[v] = 1 + max(fr) if fr else 1
-        pend[v] = len(pred2.get(v, ())) - len(fr)
-    heap = [(ready_at[v], v) for v in todo if pend[v] == 0]     # nodes with unscheduled affected prerequisites enter the queue later
-    heapq.heapify(heap)
-    ready = []                      # nodes that satisfy the readiness rule and wait for a slot, in ascending (level, id)
-    for s in range(1, T + 1):
-        if not todo:
-            break
-        while heap and heap[0][0] <= s:
-            ready.append(heapq.heappop(heap)[1])
-        ready.sort(key=lambda v: (lvl2.get(v, 0), v))
-        slots = K - frozen_cnt.get(s, 0)
-        if slots <= 0:
-            continue
-        take, ready = ready[:slots], ready[slots:]
-        for v in take:
-            sem[v] = s
-            todo.discard(v)
-            for w in succ2.get(v, ()):
-                if w in pend:
-                    pend[w] -= 1
-                    if pend[w] == 0:
-                        heapq.heappush(heap, (max(s + 1, ready_at[w]), w))
+    bot2 = {}
+    for v in sorted(needed2, key=lambda x: (-lvl2[x], x)):        # critical-path priority (see plan_chain)
+        bot2[v] = max((bot2[w] + 1 for w in succ2.get(v, ()) if w in needed2), default=0)
+
+    def _run(key):
+        sem = dict(frozen)
+        todo = set(needed2) - set(sem)
+        # Readiness rule: an affected node v can be placed in semester s iff all its frozen prerequisites are in
+        # semesters < s and all its affected prerequisites have been placed in semesters < s.
+        # ready_at[v] = 1 + max(semester of the frozen prerequisites) (1 if there is none); pend[v] = number of
+        # affected prerequisites not yet scheduled
+        ready_at, pend = {}, {}
+        for v in todo:
+            fr = [sem[u] for u in pred2.get(v, ()) if u in sem]
+            ready_at[v] = 1 + max(fr) if fr else 1
+            pend[v] = len(pred2.get(v, ())) - len(fr)
+        heap = [(ready_at[v], v) for v in todo if pend[v] == 0]     # nodes with unscheduled affected prerequisites enter the queue later
+        heapq.heapify(heap)
+        ready = []                      # nodes that satisfy the readiness rule and wait for a slot
+        for s in range(1, T + 1):
+            if not todo:
+                break
+            while heap and heap[0][0] <= s:
+                ready.append(heapq.heappop(heap)[1])
+            ready.sort(key=key)
+            slots = K - frozen_cnt.get(s, 0)
+            if slots <= 0:
+                continue
+            take, ready = ready[:slots], ready[slots:]
+            for v in take:
+                sem[v] = s
+                todo.discard(v)
+                for w in succ2.get(v, ()):
+                    if w in pend:
+                        pend[w] -= 1
+                        if pend[w] == 0:
+                            heapq.heappush(heap, (max(s + 1, ready_at[w]), w))
+        return sem
+
+    # as in plan_chain: the shorter of the level-first and the critical-path-first schedule
+    sem_a = _run(lambda v: (lvl2.get(v, 0), v))
+    sem_b = _run(lambda v: (-bot2.get(v, 0), lvl2.get(v, 0), v))
+    sem = sem_b if target in sem_b and (target not in sem_a or sem_b[target] < sem_a[target]) else sem_a
     t_inc = time.time() - t0
     ok_inc = target in sem
     plan_inc = {v: s for v, s in sem.items() if s <= sem[target]} if ok_inc else dict(sem)

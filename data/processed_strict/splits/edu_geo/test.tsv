@@ -1,0 +1,7 @@
+Slope	requiresConcept	Line_(geometry)
+Cartesian_coordinate_system	requiresConcept	Coordinate_system
+Right_triangle	requiresConcept	Triangle
+Self-similarity	requiresConcept	Similarity_(geometry)
+Decagon	requiresConcept	Polygon
+Decagon	requiresConcept	Angle
+Parallelogram	requiresConcept	Parallel_(geometry)

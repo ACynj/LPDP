@@ -1,7 +1,7 @@
 graph,instances,mk_eq_M,mk_lt_M,mk_eq_LB,M_gt_LB,max_gap
-edu_dm,132,96,36,81,69,1
+edu_dm,132,81,51,90,69,1
 edu_geo,180,180,0,92,88,0
-edu_phy,180,135,45,85,102,2
-edu_pre,180,165,15,120,66,1
-edu_course,180,120,60,81,120,6
-edu_course_tc,180,31,149,24,159,7
+edu_phy,180,132,48,97,102,2
+edu_pre,180,165,15,120,66,2
+edu_course,180,114,66,88,120,7
+edu_course_tc,180,28,152,34,159,14

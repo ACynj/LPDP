@@ -1,0 +1,58 @@
+$ /usr/bin/python3 11_submission_supplement.py seeds calib expreal
+[seeds] edu_dm: LPDP=0.227 rand=0.087+/-0.033 [0.023,0.170] not_lower=0 p=0.0198 W/T/L=16/3/3 wilcoxon=0.0008 | R: LPDP=0.8484 rand=0.8330+/-0.0137
+[seeds] edu_geo: LPDP=0.450 rand=0.103+/-0.033 [0.033,0.192] not_lower=0 p=0.0198 W/T/L=26/3/1 wilcoxon=0.0000 | R: LPDP=0.9467 rand=0.9308+/-0.0050
+[seeds] edu_phy: LPDP=0.233 rand=0.062+/-0.023 [0.017,0.133] not_lower=0 p=0.0198 W/T/L=17/6/7 wilcoxon=0.0002 | R: LPDP=0.8262 rand=0.8337+/-0.0136
+[seeds] edu_pre: LPDP=0.242 rand=0.059+/-0.027 [0.008,0.133] not_lower=0 p=0.0198 W/T/L=21/5/4 wilcoxon=0.0001 | R: LPDP=0.8159 rand=0.8300+/-0.0107
+[seeds] edu_course: LPDP=0.200 rand=0.063+/-0.023 [0.000,0.150] not_lower=0 p=0.0198 W/T/L=16/8/6 wilcoxon=0.0002 | R: LPDP=0.8228 rand=0.8603+/-0.0112
+[seeds] edu_course_tc: LPDP=0.543 rand=0.503+/-0.027 [0.448,0.578] not_lower=10 p=0.2178 W/T/L=8/11/10 wilcoxon=0.2121 | R: LPDP=0.9779 rand=0.9712+/-0.0029
+[seeds] onet_job: LPDP=0.408 rand=0.085+/-0.036 [0.025,0.242] not_lower=0 p=0.0198 W/T/L=26/0/4 wilcoxon=0.0000 | R: LPDP=0.7488 rand=0.6429+/-0.0133
+[seeds] onet_job35: LPDP=0.492 rand=0.148+/-0.036 [0.058,0.250] not_lower=0 p=0.0198 W/T/L=28/0/2 wilcoxon=0.0000 | R: LPDP=0.8949 rand=0.8327+/-0.0067
+[seeds] esco_job: LPDP=0.383 rand=0.176+/-0.036 [0.108,0.308] not_lower=0 p=0.0198 W/T/L=18/6/6 wilcoxon=0.0003 | R: LPDP=0.8919 rand=0.8579+/-0.0063
+[calib] edu_dm: top1 valid=0.8621 test=0.7 ECE raw=0.295 calib=0.0458 Brier raw=0.2994 calib=0.1374 maxgap=0.1785
+[calib] edu_geo: top1 valid=0.9038 test=0.9623 ECE raw=0.3655 calib=0.039 Brier raw=0.3683 calib=0.0987 maxgap=0.1607
+[calib] edu_phy: top1 valid=0.875 test=0.84 ECE raw=0.3324 calib=0.045 Brier raw=0.335 calib=0.154 maxgap=0.16
+[calib] edu_pre: top1 valid=0.7971 test=0.8873 ECE raw=0.2463 calib=0.0437 Brier raw=0.2491 calib=0.1129 maxgap=0.1549
+[calib] edu_course: top1 valid=0.6579 test=0.6381 ECE raw=0.2077 calib=0.0139 Brier raw=0.2082 calib=0.1297 maxgap=0.0317
+[calib] edu_course_tc: top1 valid=0.8857 test=0.895 ECE raw=0.7688 calib=0.0182 Brier raw=0.7682 calib=0.1746 maxgap=0.0247
+[calib] onet_job: top1 valid=0.6992 test=0.7098 ECE raw=0.2522 calib=0.0128 Brier raw=0.2528 calib=0.1236 maxgap=0.0392
+[calib] onet_job35: top1 valid=0.7451 test=0.7334 ECE raw=0.4422 calib=0.0082 Brier raw=0.4424 calib=0.1749 maxgap=0.0286
+[calib] esco_job: top1 valid=0.6856 test=0.6827 ECE raw=0.4773 calib=0.0085 Brier raw=0.4773 calib=0.2304 maxgap=0.0193
+[exp-real] edu_dm: LPDP expected=0.44 realized=0.227 | LPDP-uncalibrated expected=0.012 realized=0.25
+[exp-real] edu_geo: LPDP expected=0.722 realized=0.45 | LPDP-uncalibrated expected=0.012 realized=0.517
+[exp-real] edu_phy: LPDP expected=0.488 realized=0.233 | LPDP-uncalibrated expected=0.009 realized=0.258
+[exp-real] edu_pre: LPDP expected=0.419 realized=0.242 | LPDP-uncalibrated expected=0.006 realized=0.233
+[exp-real] edu_course: LPDP expected=0.358 realized=0.2 | LPDP-uncalibrated expected=0.001 realized=0.158
+[exp-real] edu_course_tc: LPDP expected=0.81 realized=0.543 | LPDP-uncalibrated expected=0.001 realized=0.828
+[exp-real] onet_job: LPDP expected=0.635 realized=0.408 | LPDP-uncalibrated expected=0.002 realized=0.367
+[exp-real] onet_job35: LPDP expected=0.767 realized=0.492 | LPDP-uncalibrated expected=0.002 realized=0.592
+[exp-real] esco_job: LPDP expected=0.619 realized=0.383 | LPDP-uncalibrated expected=0.0 realized=0.417
+submission supplement done
+$ /usr/bin/python3 11_submission_supplement.py seeds calib expreal
+[seeds] edu_dm: LPDP=0.227 rand=0.087+/-0.033 [0.023,0.170] not_lower=0 p=0.0198 W/T/L=16/3/3 wilcoxon=0.0008 | R: LPDP=0.8484 rand=0.8330+/-0.0137
+[seeds] edu_geo: LPDP=0.450 rand=0.103+/-0.033 [0.033,0.192] not_lower=0 p=0.0198 W/T/L=26/3/1 wilcoxon=0.0000 | R: LPDP=0.9467 rand=0.9308+/-0.0050
+[seeds] edu_phy: LPDP=0.233 rand=0.062+/-0.023 [0.017,0.133] not_lower=0 p=0.0198 W/T/L=17/6/7 wilcoxon=0.0002 | R: LPDP=0.8262 rand=0.8337+/-0.0136
+[seeds] edu_pre: LPDP=0.242 rand=0.059+/-0.027 [0.008,0.133] not_lower=0 p=0.0198 W/T/L=21/5/4 wilcoxon=0.0001 | R: LPDP=0.8159 rand=0.8300+/-0.0107
+[seeds] edu_course: LPDP=0.200 rand=0.063+/-0.023 [0.000,0.150] not_lower=0 p=0.0198 W/T/L=16/8/6 wilcoxon=0.0002 | R: LPDP=0.8188 rand=0.8585+/-0.0113
+[seeds] edu_course_tc: LPDP=0.543 rand=0.503+/-0.027 [0.448,0.578] not_lower=10 p=0.2178 W/T/L=8/11/10 wilcoxon=0.2121 | R: LPDP=0.9779 rand=0.9712+/-0.0029
+[seeds] onet_job: LPDP=0.408 rand=0.085+/-0.036 [0.025,0.242] not_lower=0 p=0.0198 W/T/L=26/0/4 wilcoxon=0.0000 | R: LPDP=0.7488 rand=0.6429+/-0.0133
+[seeds] onet_job35: LPDP=0.492 rand=0.148+/-0.036 [0.058,0.250] not_lower=0 p=0.0198 W/T/L=28/0/2 wilcoxon=0.0000 | R: LPDP=0.8949 rand=0.8327+/-0.0067
+[seeds] esco_job: LPDP=0.383 rand=0.176+/-0.036 [0.108,0.308] not_lower=0 p=0.0198 W/T/L=18/6/6 wilcoxon=0.0003 | R: LPDP=0.8919 rand=0.8579+/-0.0063
+[calib] edu_dm: top1 valid=0.8621 test=0.7 ECE raw=0.295 calib=0.0458 Brier raw=0.2994 calib=0.1374 maxgap=0.1785
+[calib] edu_geo: top1 valid=0.9038 test=0.9623 ECE raw=0.3655 calib=0.039 Brier raw=0.3683 calib=0.0987 maxgap=0.1607
+[calib] edu_phy: top1 valid=0.875 test=0.84 ECE raw=0.3324 calib=0.045 Brier raw=0.335 calib=0.154 maxgap=0.16
+[calib] edu_pre: top1 valid=0.7971 test=0.8873 ECE raw=0.2463 calib=0.0437 Brier raw=0.2491 calib=0.1129 maxgap=0.1549
+[calib] edu_course: top1 valid=0.6579 test=0.6381 ECE raw=0.2077 calib=0.0139 Brier raw=0.2082 calib=0.1297 maxgap=0.0317
+[calib] edu_course_tc: top1 valid=0.8857 test=0.895 ECE raw=0.7688 calib=0.0182 Brier raw=0.7682 calib=0.1746 maxgap=0.0247
+[calib] onet_job: top1 valid=0.6992 test=0.7098 ECE raw=0.2522 calib=0.0128 Brier raw=0.2528 calib=0.1236 maxgap=0.0392
+[calib] onet_job35: top1 valid=0.7451 test=0.7334 ECE raw=0.4422 calib=0.0082 Brier raw=0.4424 calib=0.1749 maxgap=0.0286
+[calib] esco_job: top1 valid=0.6856 test=0.6827 ECE raw=0.4773 calib=0.0085 Brier raw=0.4773 calib=0.2304 maxgap=0.0193
+[exp-real] edu_dm: LPDP expected=0.44 realized=0.227 | LPDP-uncalibrated expected=0.012 realized=0.25
+[exp-real] edu_geo: LPDP expected=0.722 realized=0.45 | LPDP-uncalibrated expected=0.012 realized=0.517
+[exp-real] edu_phy: LPDP expected=0.488 realized=0.233 | LPDP-uncalibrated expected=0.009 realized=0.258
+[exp-real] edu_pre: LPDP expected=0.419 realized=0.242 | LPDP-uncalibrated expected=0.006 realized=0.233
+[exp-real] edu_course: LPDP expected=0.358 realized=0.2 | LPDP-uncalibrated expected=0.001 realized=0.158
+[exp-real] edu_course_tc: LPDP expected=0.81 realized=0.543 | LPDP-uncalibrated expected=0.001 realized=0.828
+[exp-real] onet_job: LPDP expected=0.635 realized=0.408 | LPDP-uncalibrated expected=0.002 realized=0.367
+[exp-real] onet_job35: LPDP expected=0.767 realized=0.492 | LPDP-uncalibrated expected=0.002 realized=0.592
+[exp-real] esco_job: LPDP expected=0.619 realized=0.383 | LPDP-uncalibrated expected=0.0 realized=0.417
+submission supplement done

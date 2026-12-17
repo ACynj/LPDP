@@ -33,6 +33,10 @@ ap.add_argument("--train-frac", type=float, default=0.8, help="fraction of tripl
 ap.add_argument("--valid-frac", type=float, default=0.1,
                 help="fraction of triples used for validation (the remaining triples form the test set)")
 ap.add_argument("--out", default=str(ROOT / "data/processed"), help="output directory")
+ap.add_argument("--strict", action="store_true",
+                help="leakage-controlled holdout: every validation and test triple that the training graph of the "
+                     "random split already implies (a reversed edge of the same relation, or a two-hop path of the "
+                     "same relation) is moved to the training set")
 ARGS = ap.parse_args()
 OUT = Path(ARGS.out)
 OUT.mkdir(parents=True, exist_ok=True)
@@ -187,6 +191,34 @@ for name, g in graphs.items():
     n = len(idx)
     n_train, n_valid = int(n * ARGS.train_frac), int(n * ARGS.valid_frac)
     parts = {"train": idx[:n_train], "valid": idx[n_train:n_train + n_valid], "test": idx[n_train + n_valid:]}
+    moved = {}
+    if ARGS.strict:
+        # Leakage control (one pass, judged on the training graph of the random split): a held-out triple is
+        # "implied" when its reverse is observed or when an observed two-hop path of the same relation connects its
+        # endpoints; implied triples are observed rather than held out, so that the remaining holdout contains only
+        # prerequisite and requirement relations that the observed graph does not already entail.
+        from collections import defaultdict
+        train_set = {triples[i] for i in parts["train"]}
+        succ = defaultdict(set)
+        for i in parts["train"]:
+            h, r, t = triples[i]
+            succ[(h, r)].add(t)
+
+        def implied(tr):
+            h, r, t = tr
+            if (t, r, h) in train_set:
+                return True
+            return any(t in succ.get((x, r), ()) for x in succ.get((h, r), ()))
+
+        for split in ("valid", "test"):
+            keep = []
+            for i in parts[split]:
+                if implied(triples[i]):
+                    parts["train"].append(i)
+                else:
+                    keep.append(i)
+            moved[split] = len(parts[split]) - len(keep)
+            parts[split] = keep
     sdir = SDIR / name
     sdir.mkdir(exist_ok=True)
     for split, ids in parts.items():
@@ -195,8 +227,8 @@ for name, g in graphs.items():
                 h, r, t = triples[i]
                 f.write(f"{h}\t{r}\t{t}\n")
     meta[name] = {"entities": len(ents), "relations": len(g["rels"]),
-                  "triples": n, "train": n_train, "valid": n_valid, "test": n - n_train - n_valid,
-                  "ent2id": ent2id, "rel2id": rel2id}
+                  "triples": n, "train": len(parts["train"]), "valid": len(parts["valid"]), "test": len(parts["test"]),
+                  "implied_moved": moved, "ent2id": ent2id, "rel2id": rel2id}
 
 with open(OUT / "graphs_meta.json", "w", encoding="utf-8") as f:
     json.dump(meta, f, ensure_ascii=False, indent=1)

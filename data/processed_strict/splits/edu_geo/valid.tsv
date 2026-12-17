@@ -1,0 +1,11 @@
+Arc_(geometry)	requiresConcept	Geometry
+Diagonal	requiresConcept	Line_segment
+Internal_and_external_angle	requiresConcept	Edge_(geometry)
+Internal_and_external_angle	requiresConcept	Polygon
+Nonagon	requiresConcept	Polygon
+Special_right_triangles	requiresConcept	Right_triangle
+Exterior_angle_theorem	requiresConcept	Triangle
+Radius	requiresConcept	Line_segment
+Arc_(geometry)	requiresConcept	Circle
+Face_(geometry)	requiresConcept	Geometry
+Circumference	requiresConcept	Circle
