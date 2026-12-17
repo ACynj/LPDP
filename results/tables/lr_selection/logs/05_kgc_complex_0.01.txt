@@ -1,0 +1,27 @@
+[edu_dm] model=complex lr=0.01 entities=90 rels=1 train=233 valid=29 test=30
+[edu_dm] best valid MRR=0.4584
+[edu_dm] top-1 hit rate (valid+test) = 0.9492 (56/59)
+[edu_geo] model=complex lr=0.01 entities=88 rels=1 train=419 valid=52 test=53
+[edu_geo] best valid MRR=0.5277
+[edu_geo] top-1 hit rate (valid+test) = 0.9333 (98/105)
+[edu_phy] model=complex lr=0.01 entities=124 rels=1 train=389 valid=48 test=50
+[edu_phy] best valid MRR=0.3554
+[edu_phy] top-1 hit rate (valid+test) = 0.9694 (95/98)
+[edu_pre] model=complex lr=0.01 entities=196 rels=1 train=559 valid=69 test=71
+[edu_pre] best valid MRR=0.3996
+[edu_pre] top-1 hit rate (valid+test) = 0.9071 (127/140)
+[edu_course] model=complex lr=0.01 entities=1511 rels=4 train=4280 valid=535 test=536
+[edu_course] best valid MRR=0.3339
+[edu_course] top-1 hit rate (valid+test) = 0.7171 (768/1071)
+[edu_course_tc] model=complex lr=0.01 entities=1511 rels=4 train=17216 valid=2152 test=2152
+[edu_course_tc] best valid MRR=0.3557
+[edu_course_tc] top-1 hit rate (valid+test) = 0.9380 (4037/4304)
+[onet_job] model=complex lr=0.01 entities=1038 rels=6 train=9338 valid=1167 test=1168
+[onet_job] best valid MRR=0.3455
+[onet_job] top-1 hit rate (valid+test) = 0.6407 (1496/2335)
+[onet_job35] model=complex lr=0.01 entities=1047 rels=6 train=17452 valid=2181 test=2183
+[onet_job35] best valid MRR=0.4051
+[onet_job35] top-1 hit rate (valid+test) = 0.7184 (3135/4364)
+[esco_job] model=complex lr=0.01 entities=15237 rels=4 train=65595 valid=8199 test=8200
+[esco_job] best valid MRR=0.2364
+[esco_job] top-1 hit rate (valid+test) = 0.6956 (11407/16399)

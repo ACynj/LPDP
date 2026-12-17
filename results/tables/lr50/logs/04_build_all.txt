@@ -1,0 +1,13 @@
+$ /usr/bin/python3 04_build_all.py --train-frac 0.5 --valid-frac 0.25 --out /mnt/ssd/ynj/pro-chinese/lpdp-paper/data/processed_lr50
+edu_course_tc: added 16169 transitive prerequisite edges
+
+=== Graph statistics ===
+edu_dm          entities=    90 rels= 1 triples=   292 train=146 valid=73 test=73
+edu_geo         entities=    88 rels= 1 triples=   524 train=262 valid=131 test=131
+edu_phy         entities=   124 rels= 1 triples=   487 train=243 valid=121 test=123
+edu_pre         entities=   196 rels= 1 triples=   699 train=349 valid=174 test=176
+edu_course      entities=  1511 rels= 4 triples=  5351 train=2675 valid=1337 test=1339
+edu_course_tc   entities=  1511 rels= 4 triples= 21520 train=10760 valid=5380 test=5380
+onet_job        entities=  1038 rels= 6 triples= 11673 train=5836 valid=2918 test=2919
+onet_job35      entities=  1047 rels= 6 triples= 21816 train=10908 valid=5454 test=5454
+esco_job        entities= 15237 rels= 4 triples= 81994 train=40997 valid=20498 test=20499

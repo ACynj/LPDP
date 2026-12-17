@@ -1,0 +1,1339 @@
+Input/output	inDomain	CS
+Programming_language	requiresConcept	Automata_theory
+psu_CSE 511	requiresCourse	psu_CMPSC 473
+Electric_potential_energy	requiresConcept	Position_(vector)
+Binomial_coefficient	requiresConcept	Binomial_theorem
+Pyramid_(geometry)	inDomain	Geometry
+psu_CMPSC 221	requiresCourse	psu_CMPSC 122
+iowa_CS:3980	requiresCourse	iowa_CS:1210
+maryland_CMSC 436	requiresCourse	maryland_CMSC 330
+cmu_15-421	offeredBy	cmu
+Concurrency_(computer_science)	requiresConcept	Operating_system
+Artificial_intelligence	requiresConcept	Logic
+iowa_CS:4980	requiresCourse	iowa_CS:3110
+Binomial_theorem	requiresConcept	Number
+Parallel_computing	requiresConcept	Computing
+msu_CSE 450	offeredBy	msu
+caltech_CS 115	offeredBy	caltech
+Scripting_language	requiresConcept	Programming_language
+Face_(geometry)	inDomain	Geometry
+Rectangle	requiresConcept	Line_(geometry)
+Expert_system	requiresConcept	Artificial_intelligence
+Graph_theory	inDomain	CS
+Concurrency_control	requiresConcept	Computer_science
+Formal_grammar	inDomain	CS
+K-medoids	requiresConcept	Correlation_and_dependence
+Inference	inDomain	CS
+Gravitational_acceleration	requiresConcept	Force
+Decision_tree_model	requiresConcept	Conditional_probability
+psu_CMPSC 469	offeredBy	psu
+Rhombus	requiresConcept	Angle
+stanford_CS 251	offeredBy	stanford
+maryland_CMSC 423	requiresCourse	maryland_CMSC 330
+cmu_15-346	offeredBy	cmu
+Polyhedron	requiresConcept	Face_(geometry)
+illinois_CS 544	requiresCourse	illinois_CS 450
+purdue_CS 65500	requiresCourse	purdue_CS 55500
+Bayesian_network	requiresConcept	Conditional_probability
+Hierarchical_clustering	requiresConcept	Correlation_and_dependence
+Product_(mathematics)	requiresConcept	Multiplication
+Newton's_laws_of_motion	inDomain	Physics
+Computer_network	requiresConcept	Communications_protocol
+Synthetic_division	requiresConcept	Integer
+Cross_section_(geometry)	requiresConcept	Geometry
+Acceleration	requiresConcept	Force
+Function_(mathematics)	requiresConcept	Mathematics
+Focus_(geometry)	requiresConcept	Geometry
+Very_long_instruction_word	inDomain	CS
+illinois_CS 548	requiresCourse	illinois_CS 446
+Rotational_symmetry	inDomain	Geometry
+Random_forest	requiresConcept	Decision_tree
+Electrical_conductor	requiresConcept	Physics
+iowa_CS:3910	offeredBy	iowa
+Analysis_of_algorithms	requiresConcept	Asymptotic_analysis
+Electric_potential	requiresConcept	Euclidean_vector
+Quadrilateral	requiresConcept	Vertex_(geometry)
+Spherical_law_of_cosines	requiresConcept	Geometry
+Product_topology	inDomain	Precalculus
+stanford_CS 103A	requiresCourse	stanford_CS 103
+Partial_fraction_decomposition	requiresConcept	Multiplication
+Altitude_(triangle)	requiresConcept	Point_(geometry)
+Naive_Bayes_classifier	requiresConcept	Statistical_classification
+Potential_energy	requiresConcept	Displacement_(vector)
+mit_6.850	offeredBy	mit
+Pentagon	requiresConcept	Vertex_(geometry)
+Plane_(geometry)	requiresConcept	Geometry
+Sound_intensity	requiresConcept	Sound
+Sample_(statistics)	requiresConcept	Statistical_population
+cmu_15-359	offeredBy	cmu
+Natural_logarithm	requiresConcept	Mathematics
+Statistical_inference	requiresConcept	Random_variable
+Interaction_design	requiresConcept	User_interface
+Software_development	requiresConcept	Computer_programming
+Diagonal	requiresConcept	Polygon
+Numerical_analysis	requiresConcept	Algorithm
+Electromagnetic_spectrum	requiresConcept	Electron
+maryland_CMSC 433	requiresCourse	maryland_CMSC 330
+Coding_theory	requiresConcept	Computer_science
+Gradient_descent	requiresConcept	Maxima_and_minima
+mit_6.115	offeredBy	mit
+stanford_CS 327A	requiresCourse	stanford_CS 223A
+iowa_CS:5850	requiresCourse	iowa_CS:3330
+purdue_CS 53600	offeredBy	purdue
+Statistics	inDomain	CS
+Java_(programming_language)	requiresConcept	Compiler
+cmu_15-214	requiresCourse	cmu_15-122
+Even_and_odd_functions	requiresConcept	Mathematics
+Insulator_(electricity)	requiresConcept	Electric_current
+psu_CMPSC 460	requiresCourse	psu_CMPSC 469
+Random_forest	requiresConcept	Ensemble_learning
+Point_(geometry)	inDomain	Geometry
+iowa_CS:5350	requiresCourse	iowa_CS:4340
+Central_tendency	requiresConcept	Mode_(statistics)
+Statistical_significance	requiresConcept	Confidence_interval
+Random_walk	requiresConcept	Probability_theory
+maryland_CMSC 435	offeredBy	maryland
+Dodecagon	inDomain	Geometry
+Profiling_(computer_programming)	inDomain	CS
+Common_logarithm	requiresConcept	Multiplication
+Elastic_collision	inDomain	Physics
+Rendering_(computer_graphics)	requiresConcept	Computer_graphics
+Data_mining	inDomain	DataMining
+Superscalar	requiresConcept	Multi-core_processor
+mit_6.005	requiresCourse	mit_6.042
+Continuous_function	requiresConcept	Mathematics
+mit_6.101	requiresCourse	mit_6.071
+Computational_geometry	requiresConcept	Analysis_of_algorithms
+caltech_CS 151	offeredBy	caltech
+Equilateral_triangle	requiresConcept	Edge_(geometry)
+Rhombus	requiresConcept	Vertex_(geometry)
+Martingale_(probability_theory)	requiresConcept	Expected_value
+illinois_CS 426	requiresCourse	illinois_CS 421
+Strength_of_materials	requiresConcept	Plasticity_(physics)
+Point_(geometry)	inDomain	Precalculus
+Cylinder_(geometry)	requiresConcept	Mathematics
+Square	requiresConcept	Parallel_(geometry)
+Sine_wave	requiresConcept	Sine
+Two-dimensional_space	inDomain	Geometry
+Pythagorean_theorem	requiresConcept	Mathematics
+Speed	inDomain	Physics
+Kite_(geometry)	requiresConcept	Angle
+Trigonometric_substitution	requiresConcept	Trigonometric_functions
+Suffix_tree	inDomain	CS
+Interference_(wave_propagation)	inDomain	Physics
+mit_6.833	offeredBy	mit
+msu_CSE 498	offeredBy	msu
+Suffix_tree	requiresConcept	String_searching_algorithm
+illinois_CS 554	requiresCourse	illinois_CS 457
+Origin_(mathematics)	requiresConcept	Point_(geometry)
+Rotation_of_axes	requiresConcept	Mathematics
+Principal_component_analysis	requiresConcept	Standard_deviation
+Multiplicative_inverse	requiresConcept	Mathematics
+Dynamic_programming	requiresConcept	Algorithm
+Computational_complexity_theory	requiresConcept	Computer_science
+Empty_sum	requiresConcept	Number
+Potential_energy	requiresConcept	Physics
+Cone	requiresConcept	Geometry
+Computer_science	inDomain	CS
+Transaction_processing	requiresConcept	Concurrency_control
+cmu_15-410	requiresCourse	cmu_15-213
+Deformation_(engineering)	inDomain	Physics
+Strength_of_materials	requiresConcept	Elasticity_(physics)
+Snell's_law	requiresConcept	Motion_(physics)
+caltech_CS/SS 152	requiresCourse	caltech_CS 38
+Compiler	inDomain	CS
+Autonomous_robot	requiresConcept	Motion_planning
+Variable_(computer_science)	requiresConcept	Computer_programming
+mit_6.820	offeredBy	mit
+stanford_CS 267	requiresCourse	stanford_CS 161
+Inverse_trigonometric_functions	requiresConcept	Trigonometric_functions
+illinois_CS 427	requiresCourse	illinois_CS 373
+Trigonometric_tables	requiresConcept	Geometry
+Degree_of_a_polynomial	requiresConcept	Arithmetic
+stanford_CS 224U	requiresCourse	stanford_CS 124
+Triangle_inequality	requiresConcept	Edge_(geometry)
+caltech_CS 38	offeredBy	caltech
+stanford_CS 211	offeredBy	stanford
+Diameter	requiresConcept	Geometry
+Statistical_hypothesis_testing	inDomain	DataMining
+Dynamic_programming	requiresConcept	Recursion
+Chord_(geometry)	requiresConcept	Mathematics
+Midpoint	requiresConcept	Line_segment
+Free_fall	requiresConcept	Physics
+Analysis_of_algorithms	requiresConcept	Probability_theory
+Precision_and_recall	requiresConcept	Statistical_hypothesis_testing
+purdue_CS 63800	offeredBy	purdue
+Ray_tracing_(graphics)	requiresConcept	Computer_graphics
+Analysis_of_algorithms	requiresConcept	Computational_complexity_theory
+Elasticity_(physics)	requiresConcept	Force
+mit_6.142	offeredBy	mit
+Denotational_semantics	requiresConcept	Programming_language
+Free_fall	requiresConcept	Speed
+iowa_CS:4330	requiresCourse	iowa_CS:3330
+Eigenvalues_and_eigenvectors	requiresConcept	Matrix_(mathematics)
+Ellipse	requiresConcept	Curve
+mit_6.THM	offeredBy	mit
+Acceleration	requiresConcept	Distance
+msu_CSE 335	requiresCourse	msu_CSE 260
+maryland_CMSC 420	offeredBy	maryland
+Le_Sage's_theory_of_gravitation	requiresConcept	Gravity
+Internal_and_external_angle	requiresConcept	Edge_(geometry)
+Index_(database)	requiresConcept	Database
+mit_6.838	requiresCourse	mit_6.837
+Image_processing	inDomain	CS
+Dynamic_memory_allocation	requiresConcept	Operating_system
+Linear_regression	requiresConcept	Regression_analysis
+psu_CMPSC 443	requiresCourse	psu_CMPSC 473
+psu_CSE 557	requiresCourse	psu_CMPSC 455
+Application_software	inDomain	CS
+mit_6.720	offeredBy	mit
+Cryptanalysis	requiresConcept	Modular_arithmetic
+iowa_CS:2210	offeredBy	iowa
+Document_classification	requiresConcept	Machine_learning
+Gravitational_field	inDomain	Physics
+NP-complete	requiresConcept	Algorithm
+Sine_wave	inDomain	Precalculus
+purdue_CS 52600	offeredBy	purdue
+Real_line	requiresConcept	Line_(geometry)
+Refractive_index	requiresConcept	Distance
+Data_mining	requiresConcept	Statistical_population
+Recursion	requiresConcept	Logic
+Lexical_analysis	requiresConcept	Regular_expression
+Transmission_medium	inDomain	Physics
+Transaction_processing	requiresConcept	Computer_science
+Internet	requiresConcept	Routing
+mit_6.815	offeredBy	mit
+Base_(exponentiation)	requiresConcept	Arithmetic
+Natural_logarithm	inDomain	Precalculus
+Sonic_boom	requiresConcept	Sound
+cmu_15-387	requiresCourse	cmu_15-112
+Data_mining	requiresConcept	Statistical_classification
+mit_6.878	offeredBy	mit
+Even_and_odd_functions	inDomain	Precalculus
+Standing_wave	requiresConcept	Physics
+Relational_model	requiresConcept	Data
+stanford_CS 193A	requiresCourse	stanford_CS 106B
+Secant_line	inDomain	Precalculus
+mit_6.854	requiresCourse	mit_6.041
+maryland_CMSC 414	offeredBy	maryland
+Data_mining	requiresConcept	Association_rule_learning
+Diffraction	requiresConcept	Physics
+cmu_15-421	requiresCourse	cmu_15-112
+Partial_fraction_decomposition	requiresConcept	Mathematics
+Biclustering	requiresConcept	Arithmetic_mean
+Boundary_value_problem	requiresConcept	Partial_differential_equation
+Electromagnetic_spectrum	requiresConcept	Frequency
+Digital_signature	requiresConcept	Algorithm
+Sonic_boom	requiresConcept	Wave
+Parsing	requiresConcept	Formal_grammar
+Wavelet	inDomain	CS
+Complex_plane	requiresConcept	Mathematics
+Inverse_trigonometric_functions	requiresConcept	Triangle
+Processor_register	inDomain	CS
+Array_data_structure	requiresConcept	Data_structure
+caltech_CS 119	offeredBy	caltech
+Least_squares	requiresConcept	Arithmetic_mean
+Degree_(angle)	inDomain	Precalculus
+Relational_model	requiresConcept	Predicate_logic
+Rotation_of_axes	requiresConcept	Number
+Mechanical_energy	requiresConcept	Motion_(physics)
+Regular_language	requiresConcept	Computability
+mit_6.245	requiresCourse	mit_6.241
+Domain_of_a_function	requiresConcept	Mathematics
+psu_CMPSC 460	requiresCourse	psu_CMPSC 312
+Amortized_analysis	requiresConcept	Data_structure
+Shortest_path_problem	inDomain	CS
+Cross_product	requiresConcept	Multiplication
+Reflection_symmetry	requiresConcept	Reflection_(mathematics)
+Sine	requiresConcept	Point_(geometry)
+mit_6.376	offeredBy	mit
+Electromotive_force	requiresConcept	Coulomb's_law
+psu_CMPSC 438	offeredBy	psu
+caltech_BE/CS 196	offeredBy	caltech
+Dielectric	requiresConcept	Physics
+Pythagorean_theorem	requiresConcept	Line_(geometry)
+iowa_CS:3820	requiresCourse	iowa_CS:2820
+cmu_15-213	requiresCourse	cmu_15-122
+Mathematical_optimization	requiresConcept	Arithmetic
+Feedforward_neural_network	requiresConcept	Artificial_neural_network
+Motion_planning	inDomain	CS
+illinois_CS 420	offeredBy	illinois
+Reflection_symmetry	requiresConcept	Rotation_(mathematics)
+Electric_current	inDomain	Physics
+High-level_programming_language	inDomain	CS
+Function_composition	inDomain	Precalculus
+maryland_CMSC 733	offeredBy	maryland
+Prism_(geometry)	requiresConcept	Vertex_(geometry)
+PSPACE	inDomain	CS
+Cross_product	requiresConcept	Mathematics
+Elastic_collision	requiresConcept	Velocity
+stanford_CS 246	requiresCourse	stanford_CS 107
+Basis_(linear_algebra)	inDomain	Precalculus
+Thread_(computer_science)	inDomain	CS
+Phase_velocity	inDomain	Physics
+Binomial	inDomain	Precalculus
+Data_mining	requiresConcept	Artificial_intelligence
+Electrical_resistance_and_conductance	inDomain	Physics
+Machine_learning	requiresConcept	Statistical_inference
+msu_CSE 847	offeredBy	msu
+Introduction_to_Algorithms	inDomain	CS
+Random_graph	requiresConcept	Combinatorics
+stanford_CS 103	requiresCourse	stanford_CS 106A
+Normal_force	requiresConcept	Contact_force
+cmu_15-491	requiresCourse	cmu_15-122
+Capacitance	requiresConcept	Voltage
+Algebraic_expression	requiresConcept	Integer
+Multiplication	requiresConcept	Number
+psu_CMPSC 474	offeredBy	psu
+Approximation_algorithm	requiresConcept	Computer_science
+PSPACE	requiresConcept	Computational_complexity_theory
+P_versus_NP_problem	requiresConcept	Integer
+stanford_CS 276	requiresCourse	stanford_CS 107
+Rotational_symmetry	requiresConcept	Geometry
+Limit_(mathematics)	inDomain	Precalculus
+msu_CSE 335	offeredBy	msu
+cmu_15-294	requiresCourse	cmu_15-112
+Scalar_(mathematics)	requiresConcept	Vector_space
+msu_CSE 429	requiresCourse	msu_CSE 131
+Parsing	requiresConcept	Finite-state_machine
+Unix	requiresConcept	Operating_system
+Machine_learning	requiresConcept	Markov_chain
+Stepwise_regression	inDomain	DataMining
+Parallelogram	requiresConcept	Line_(geometry)
+Quadratic_function	requiresConcept	Function_(mathematics)
+Torque	requiresConcept	Force
+Computer_science	requiresConcept	Foundations_of_mathematics
+Exponential_growth	requiresConcept	Number
+Numerical_analysis	requiresConcept	Matrix_(mathematics)
+Web_server	requiresConcept	Operating_system
+psu_CMPSC 471	requiresCourse	psu_CMPSC 461
+Martingale_(probability_theory)	requiresConcept	Random_variable
+Velocity	requiresConcept	Physics
+Markov_chain	requiresConcept	Conditional_probability
+Virtual_image	requiresConcept	Light
+Law_of_sines	requiresConcept	Trigonometry
+Electrostatics	requiresConcept	Field_(physics)
+illinois_CS 101	offeredBy	illinois
+Linear_equation	requiresConcept	Line_(geometry)
+princeton_ELE  475,COS  475	requiresCourse	princeton_COS  375,ELE  375
+Concurrent_computing	inDomain	CS
+Friction	requiresConcept	Force
+Focus_(geometry)	requiresConcept	Mathematics
+Genetic_algorithm	inDomain	CS
+Spectral_clustering	requiresConcept	Dimensionality_reduction
+Line–line_intersection	inDomain	Precalculus
+Embedded_system	requiresConcept	Operating_system
+Sum	requiresConcept	Mathematics
+Right_angle	requiresConcept	Geometry
+Real_line	inDomain	Precalculus
+Ordinary_differential_equation	inDomain	CS
+Cluster_analysis	requiresConcept	Computer_science
+Prediction	inDomain	CS
+C++	requiresConcept	Object-oriented_programming
+mit_6.863	requiresCourse	mit_6.034
+Parallelogram	requiresConcept	Point_(geometry)
+psu_CSE 555	offeredBy	psu
+Transaction_processing	requiresConcept	Database
+mit_6.521	requiresCourse	mit_6.071
+purdue_CS 53500	offeredBy	purdue
+Syntax	inDomain	CS
+Cross_product	requiresConcept	Number
+mit_6.521	offeredBy	mit
+Numerical_analysis	requiresConcept	Floating_point
+Level_of_measurement	requiresConcept	Mode_(statistics)
+Computer	inDomain	CS
+Bayesian_network	requiresConcept	Probability_density_function
+cmu_15-381	offeredBy	cmu
+Polyhedron	requiresConcept	Geometry
+stanford_CS 247	requiresCourse	stanford_CS 106B
+Product_(mathematics)	requiresConcept	Mathematics
+Cone	inDomain	Geometry
+Sine	requiresConcept	Polygon
+Pythagorean_theorem	requiresConcept	Geometry
+stanford_CS 124	requiresCourse	stanford_CS 109
+caltech_CMS/CS/CNS/EE 155	requiresCourse	caltech_CS/CNS/EE 156
+Computer_security	requiresConcept	Computer_science
+Euclidean_vector	requiresConcept	Vector_(mathematics_and_physics)
+Special_right_triangles	inDomain	Geometry
+Elementary_matrix	requiresConcept	Identity_matrix
+Analysis_of_algorithms	requiresConcept	Graph_theory
+Unsupervised_learning	inDomain	CS
+iowa_CS:4700	requiresCourse	iowa_CS:2630
+Data_structure	requiresConcept	Data
+Theoretical_computer_science	requiresConcept	Computer_science
+Data_warehouse	inDomain	CS
+Programming_paradigm	requiresConcept	Computer_science
+illinois_CS 421	requiresCourse	illinois_CS 373
+mit_6.452	offeredBy	mit
+Biclustering	inDomain	DataMining
+cmu_15-457	requiresCourse	cmu_15-451
+Equations_of_motion	requiresConcept	Speed
+Scaling_(geometry)	inDomain	Geometry
+Rotational_symmetry	requiresConcept	Angle
+purdue_CS 61500	offeredBy	purdue
+Polynomial	requiresConcept	Arithmetic
+Bisection	requiresConcept	Line_segment
+Special_right_triangles	requiresConcept	Polygon
+Least_squares	inDomain	CS
+psu_CMPSC 483W	offeredBy	psu
+Line_(geometry)	requiresConcept	Mathematics
+Gravitational_acceleration	requiresConcept	Position_(vector)
+Potential_energy	requiresConcept	Force
+msu_CSE 420	requiresCourse	msu_CSE 320
+Rigid_transformation	requiresConcept	Line_(geometry)
+Programming_style	requiresConcept	Computer_programming
+Quadratic_formula	requiresConcept	Polynomial
+cmu_15-312	requiresCourse	cmu_15-251
+Trapezoid	requiresConcept	Point_(geometry)
+Encryption	inDomain	CS
+cmu_15-392	offeredBy	cmu
+Parallel_computing	requiresConcept	Time_complexity
+Newton's_law_of_universal_gravitation	requiresConcept	Gravity
+mit_6.301	offeredBy	mit
+Mixture_model	requiresConcept	Conditional_probability
+illinois_CS 463	requiresCourse	illinois_CS 475
+Pythagorean_trigonometric_identity	requiresConcept	Geometry
+Spherical_law_of_cosines	requiresConcept	Trigonometric_functions
+mit_6.701	requiresCourse	mit_6.003
+Computer_architecture	requiresConcept	Computer
+Electrical_conductor	requiresConcept	Electric_current
+illinois_CS 466	requiresCourse	illinois_CS 225
+Gravitational_field	requiresConcept	Physics
+Sample_(statistics)	inDomain	DataMining
+Ellipse	inDomain	Precalculus
+Unix	requiresConcept	Computer
+Linear_separability	inDomain	DataMining
+caltech_CS 122	offeredBy	caltech
+cmu_15-237	offeredBy	cmu
+Square	requiresConcept	Edge_(geometry)
+Multiclass_classification	inDomain	DataMining
+illinois_CS 475	offeredBy	illinois
+Ohm's_law	requiresConcept	Voltage
+illinois_CS 225	offeredBy	illinois
+Estimation_theory	requiresConcept	Statistical_inference
+Dispersion_(optics)	requiresConcept	Color
+Virtual_memory	requiresConcept	Computer_architecture
+Diameter	requiresConcept	Chord_(geometry)
+msu_CSE 429	requiresCourse	msu_CSE 231
+Cryptography	requiresConcept	Mathematics
+Sonic_boom	requiresConcept	Physics
+Amortized_analysis	requiresConcept	Best,_worst_and_average_case
+Plane_(geometry)	inDomain	Precalculus
+Exponentiation	requiresConcept	Mathematics
+Line_segment	requiresConcept	Geometry
+Asymptote	requiresConcept	Geometry
+msu_CSE 251	requiresCourse	msu_CSE 131
+cmu_15-317	offeredBy	cmu
+psu_CMPSC 463	requiresCourse	psu_CMPSC 462
+OPTICS_algorithm	requiresConcept	Arithmetic_mean
+Elastic_collision	requiresConcept	Physics
+stanford_CS 244B	requiresCourse	stanford_CS 249A
+stanford_CS 167	offeredBy	stanford
+Chord_(geometry)	inDomain	Geometry
+Total_internal_reflection	inDomain	Physics
+illinois_CS 225	requiresCourse	illinois_CS 125
+Rectangle	requiresConcept	Right_angle
+iowa_CS:2110	offeredBy	iowa
+Gravitational_acceleration	requiresConcept	Acceleration
+Circular_sector	requiresConcept	Circle
+Speech_recognition	requiresConcept	Artificial_intelligence
+Virtual_reality	inDomain	CS
+mit_6.02	offeredBy	mit
+Absorption_spectroscopy	inDomain	Physics
+illinois_CS 544	offeredBy	illinois
+Software_development	requiresConcept	Software_engineering
+Differential_equation	requiresConcept	Number
+Precision_and_recall	requiresConcept	Null_hypothesis
+Magnetism	requiresConcept	Force
+Polar_coordinate_system	requiresConcept	Geometry
+Correlation_and_dependence	inDomain	CS
+Type_I_and_type_II_errors	requiresConcept	Statistical_population
+Bayesian_probability	requiresConcept	Random_variable
+Slope	inDomain	Geometry
+OPTICS_algorithm	requiresConcept	Correlation_and_dependence
+cmu_15-462	offeredBy	cmu
+psu_CMPSC 201	offeredBy	psu
+Profiling_(computer_programming)	requiresConcept	Algorithm
+F1_score	inDomain	DataMining
+Decagon	inDomain	Geometry
+Posterior_probability	requiresConcept	Probability_density_function
+Projectile_motion	requiresConcept	Gravity
+msu_CSE 498	requiresCourse	msu_CSE 422
+Quantum_mechanics	requiresConcept	Randomness
+caltech_CS 1	offeredBy	caltech
+Cryptanalysis	requiresConcept	Cryptography
+mit_6.437	requiresCourse	mit_6.041
+mit_6.864	requiresCourse	mit_6.046
+Geometric_series	requiresConcept	Series_(mathematics)
+stanford_CS 348A	offeredBy	stanford
+msu_CSE 471	requiresCourse	msu_CSE 320
+iowa_CS:2111	requiresCourse	iowa_CS:2110
+caltech_CS 11	offeredBy	caltech
+Friction	requiresConcept	Physics
+mit_6.838	offeredBy	mit
+Monad_(functional_programming)	inDomain	CS
+Anomaly_detection	requiresConcept	Outlier
+stanford_CS 221	requiresCourse	stanford_CS 106B
+Cryptanalysis	requiresConcept	Information_security
+Artificial_intelligence	requiresConcept	Computer_programming
+Machine_learning	requiresConcept	Probability_density_function
+mit_6.775	offeredBy	mit
+Support_vector_machine	inDomain	DataMining
+psu_CMPSC 457	offeredBy	psu
+Cone	inDomain	Precalculus
+Tangent	requiresConcept	Geometry
+cmu_15-449	offeredBy	cmu
+mit_6.0002	requiresCourse	mit_6.0001
+illinois_CS 410	requiresCourse	illinois_CS 225
+Motion_graphs_and_derivatives	requiresConcept	Position_(vector)
+Snell's_law	requiresConcept	Wavelength
+Partial_fraction_decomposition	requiresConcept	Factorization
+caltech_BE/CS/CNS/Bi 191	requiresCourse	caltech_CS 21
+Doppler_effect	requiresConcept	Relative_velocity
+Tension_(physics)	requiresConcept	Force
+OSI_model	inDomain	CS
+stanford_CS 148	offeredBy	stanford
+Finite-state_machine	requiresConcept	Logic
+Common_logarithm	requiresConcept	Exponentiation
+stanford_CS 244B	requiresCourse	stanford_CS 144
+Electrostatics	requiresConcept	Coulomb's_law
+Minor_(linear_algebra)	requiresConcept	Determinant
+Energy_level	inDomain	Physics
+Java_(programming_language)	requiresConcept	Object-oriented_programming
+mit_6.042	offeredBy	mit
+Dielectric	requiresConcept	Energy
+msu_CSE 331	requiresCourse	msu_CSE 260
+Hexagon	inDomain	Geometry
+mit_6.341	requiresCourse	mit_6.011
+Le_Sage's_theory_of_gravitation	requiresConcept	Speed
+Computer_graphics	requiresConcept	Personal_computer
+Type_I_and_type_II_errors	inDomain	DataMining
+Newton's_law_of_universal_gravitation	requiresConcept	Force
+OPTICS_algorithm	requiresConcept	Cluster_analysis
+Law_of_sines	requiresConcept	Line_segment
+Base_(exponentiation)	inDomain	Precalculus
+Octagon	requiresConcept	Line_segment
+caltech_CMS/CS/EE 144	requiresCourse	caltech_Ma/CS 6
+mit_6.374	requiresCourse	mit_6.012
+Sound_intensity	inDomain	Physics
+Acceleration	inDomain	Physics
+Exponential_function	requiresConcept	Exponentiation
+Computer_security	requiresConcept	Security
+mit_6.262	requiresCourse	mit_6.041
+Free_fall	requiresConcept	Gravitational_acceleration
+Linear_algebra	inDomain	CS
+Exponential_function	requiresConcept	Number
+Confidence_interval	requiresConcept	Sample_(statistics)
+Microcode	requiresConcept	Assembly_language
+stanford_CS 231M	requiresCourse	stanford_CS 231A
+Inelastic_collision	requiresConcept	Force
+Data_mining	requiresConcept	Statistical_hypothesis_testing
+Communication	inDomain	CS
+Pattern_recognition	requiresConcept	Computer_science
+Student's_t-test	requiresConcept	Standard_deviation
+Parallel_algorithm	requiresConcept	Algorithm
+Total_internal_reflection	requiresConcept	Refraction
+Trigonometric_functions	requiresConcept	Mathematics
+mit_6.871	offeredBy	mit
+iowa_CS:3910	requiresCourse	iowa_CS:2420
+K-means_clustering	requiresConcept	Cluster_analysis
+Square	requiresConcept	Point_(geometry)
+Displacement_(vector)	requiresConcept	Motion_(physics)
+ML_(programming_language)	requiresConcept	Functional_programming
+Continuous_function	inDomain	Precalculus
+msu_CSE 473	requiresCourse	msu_CSE 335
+Energy_level	requiresConcept	Physics
+Equations_of_motion	requiresConcept	Force
+Circular_motion	requiresConcept	Curve
+Computer_science	requiresConcept	Graph_theory
+cmu_15-415	requiresCourse	cmu_15-213
+Slope	requiresConcept	Geometry
+Computational_complexity_theory	requiresConcept	Complexity
+Diameter	requiresConcept	Point_(geometry)
+caltech_CS/EE 143	offeredBy	caltech
+Magnetism	requiresConcept	Magnet
+Central_tendency	requiresConcept	Median
+Graph_coloring	requiresConcept	Dynamic_programming
+Pythagorean_triple	requiresConcept	Edge_(geometry)
+Theoretical_computer_science	requiresConcept	Mathematics
+caltech_CS/SS 152	offeredBy	caltech
+caltech_CMS/CS/CNS/EE 155	offeredBy	caltech
+Non-inertial_reference_frame	requiresConcept	Motion_(physics)
+Altitude_(triangle)	requiresConcept	Angle
+Database_management_system	requiresConcept	Computer
+cmu_15-414	offeredBy	cmu
+mit_6.835	offeredBy	mit
+Operating_system	inDomain	CS
+mit_6.302	requiresCourse	mit_6.003
+Circular_sector	requiresConcept	Geometry
+C++	inDomain	CS
+Multiplication	requiresConcept	Mathematics
+Dynamic_programming	requiresConcept	Introduction_to_Algorithms
+mit_6.857	offeredBy	mit
+Amplitude	inDomain	Physics
+Parsing	requiresConcept	Lexical_analysis
+psu_CMPSC 221	offeredBy	psu
+Rectangle	requiresConcept	Line_segment
+Kernel_(computing)	inDomain	CS
+PageRank	inDomain	CS
+Hardness	requiresConcept	Strength_of_materials
+Data_warehouse	requiresConcept	Data
+Newton's_law_of_universal_gravitation	requiresConcept	Physics
+iowa_CS:4420	requiresCourse	iowa_CS:3330
+NP_(complexity)	requiresConcept	Computer_science
+cmu_15-312	requiresCourse	cmu_15-210
+Internal_and_external_angle	requiresConcept	Line_segment
+psu_CSE 597A	offeredBy	psu
+Graph_theory	requiresConcept	Computational_science
+maryland_CMSC 435	requiresCourse	maryland_CMSC 417
+Distributed_computing	requiresConcept	Computational_complexity_theory
+stanford_CS 231N	requiresCourse	stanford_CS 229
+HTML	inDomain	CS
+Divide_and_conquer_algorithm	requiresConcept	Recursion
+Large_deviations_theory	requiresConcept	Probability_theory
+stanford_CS 205A	offeredBy	stanford
+Pentagon	requiresConcept	Point_(geometry)
+Monte_Carlo_method	requiresConcept	Statistical_inference
+Two-dimensional_space	requiresConcept	Plane_(geometry)
+Random_forest	requiresConcept	Machine_learning
+Programmer	requiresConcept	Programming_language
+psu_CSE 560	requiresCourse	psu_CSE 565
+Stochastic_process	requiresConcept	Probability
+Quadratic_equation	requiresConcept	Mathematics
+maryland_CMSC 411	offeredBy	maryland
+mit_6.334	offeredBy	mit
+msu_CSE 460	offeredBy	msu
+Reinforcement_learning	requiresConcept	Machine_learning
+Pentagon	requiresConcept	Geometry
+Linear_regression	inDomain	DataMining
+mit_6.858	requiresCourse	mit_6.005
+Inverse_trigonometric_functions	requiresConcept	Trigonometry
+Orientation_(geometry)	requiresConcept	Mathematics
+Cryptography	requiresConcept	Mathematical_proof
+Analytic_geometry	requiresConcept	Number
+Triangle_inequality	requiresConcept	Angle
+cmu_15-412	requiresCourse	cmu_15-410
+caltech_CS 3	requiresCourse	caltech_CS 2
+Linear_equation	inDomain	Precalculus
+mit_6.375	offeredBy	mit
+psu_CMPSC 450	requiresCourse	psu_CMPSC 201
+psu_CMPSC 312	offeredBy	psu
+Linear_function	requiresConcept	Function_(mathematics)
+stanford_CS 144	offeredBy	stanford
+Gravity_of_Earth	inDomain	Physics
+illinois_CS 563	requiresCourse	illinois_CS 461
+Algorithm	requiresConcept	Computing
+mit_6.434	offeredBy	mit
+NP_(complexity)	inDomain	CS
+Natural_language_processing	requiresConcept	Unsupervised_learning
+Pythagorean_trigonometric_identity	requiresConcept	Trigonometry
+Mathematics	inDomain	Precalculus
+Randomness	requiresConcept	Mathematics
+Input/output	requiresConcept	Computer
+cmu_15-365	requiresCourse	cmu_15-213
+Geometrical_optics	requiresConcept	Ray_(optics)
+Principal_component_analysis	requiresConcept	Dimensionality_reduction
+msu_CSE 410	requiresCourse	msu_CSE 260
+Asymptote	requiresConcept	Curve
+Pushdown_automaton	requiresConcept	Computability
+psu_CSE 550	offeredBy	psu
+msu_CSE 232	offeredBy	msu
+Linear_separability	requiresConcept	Hyperplane
+Trigonometric_functions	requiresConcept	Polygon
+Natural_language_processing	requiresConcept	Artificial_intelligence
+Convex_polygon	requiresConcept	Line_segment
+Lisp_(programming_language)	requiresConcept	Scope_(computer_science)
+Potential_energy	requiresConcept	Work_(physics)
+Model_checking	requiresConcept	Computer_science
+System_call	inDomain	CS
+Web_search_engine	requiresConcept	Algorithm
+cmu_15-295	requiresCourse	cmu_15-122
+maryland_CMSC 631	requiresCourse	maryland_CMSC 330
+Monotonic_function	requiresConcept	Function_(mathematics)
+iowa_CS:3640	requiresCourse	iowa_CS:2630
+Functional_programming	requiresConcept	Computer_programming
+Synthetic_division	requiresConcept	Polynomial_long_division
+Equilateral_triangle	requiresConcept	Line_segment
+Vertex_(geometry)	requiresConcept	Geometry
+Recurrence_relation	requiresConcept	Mathematics
+Symmetric_multiprocessing	requiresConcept	Concurrency_(computer_science)
+Decagon	requiresConcept	Vertex_(geometry)
+cmu_15-410	offeredBy	cmu
+mit_6.872	offeredBy	mit
+Altitude_(triangle)	requiresConcept	Geometry
+Pythagorean_triple	requiresConcept	Point_(geometry)
+psu_CMPSC 469	requiresCourse	psu_CMPSC 360
+Computer_animation	requiresConcept	Computational_geometry
+Relational_database_management_system	requiresConcept	Relational_algebra
+stanford_CS 224U	requiresCourse	stanford_CS 224N
+maryland_CMSC 421	requiresCourse	maryland_CMSC 330
+Quantum_computer	requiresConcept	Theoretical_computer_science
+Binomial_coefficient	requiresConcept	Mathematics
+mit_6.690	requiresCourse	mit_6.013
+stanford_CS 107	requiresCourse	stanford_CS 106B
+Parsing	requiresConcept	Algorithm_design
+Database_design	requiresConcept	Data_structure
+Linear_programming	inDomain	CS
+Computer_vision	requiresConcept	Analysis_of_algorithms
+Hexagon	requiresConcept	Line_(geometry)
+Sine	requiresConcept	Angle
+Right_triangle	inDomain	Geometry
+Plasticity_(physics)	inDomain	Physics
+Artificial_intelligence	requiresConcept	Computer
+psu_CMPSC 102	offeredBy	psu
+Plane_curve	inDomain	Precalculus
+Fatigue_(material)	requiresConcept	Elasticity_(physics)
+stanford_CS 196	offeredBy	stanford
+Firewall_(computing)	requiresConcept	Information_security
+Reinforcement_learning	inDomain	CS
+Mathematical_induction	requiresConcept	Mathematics
+msu_CSE 471	requiresCourse	msu_CSE 335
+Interpolation	requiresConcept	Mathematics
+mit_6.634	offeredBy	mit
+Dielectric	requiresConcept	Coulomb's_law
+caltech_CS 138	requiresCourse	caltech_CS 38
+Dynamic_programming	requiresConcept	Algorithm_design
+Line_(geometry)	inDomain	Precalculus
+Equilateral_triangle	inDomain	Geometry
+Anomaly_detection	requiresConcept	Cluster_analysis
+Hidden_Markov_model	requiresConcept	Markov_chain
+mit_6.THM	requiresCourse	mit_6.UAT
+Autonomous_robot	inDomain	CS
+Binomial	requiresConcept	Polynomial
+Computer	requiresConcept	Digital_electronics
+Java_(programming_language)	inDomain	CS
+Radius	inDomain	Geometry
+Chord_(geometry)	requiresConcept	Geometry
+stanford_CS 161	offeredBy	stanford
+Angle_bisector_theorem	requiresConcept	Perpendicular
+caltech_CS 101	requiresCourse	caltech_CS 21
+Congruence_(geometry)	inDomain	Geometry
+Magnetism	inDomain	Physics
+Statistical_hypothesis_testing	requiresConcept	Random_variable
+Naive_Bayes_classifier	requiresConcept	Standard_deviation
+mit_6.852	requiresCourse	mit_6.046
+Pyramid_(geometry)	requiresConcept	Line_(geometry)
+Probability	inDomain	CS
+Type_I_and_type_II_errors	requiresConcept	Statistical_hypothesis_testing
+Injective_function	inDomain	Precalculus
+Probability_theory	inDomain	CS
+msu_CSE 480	offeredBy	msu
+Matrix_ring	requiresConcept	Matrix_(mathematics)
+msu_CSE 320	offeredBy	msu
+Geometrical_optics	requiresConcept	Light
+Virtual_memory	requiresConcept	Memory_hierarchy
+Electric_potential_energy	requiresConcept	Force
+Student's_t-test	requiresConcept	Sample_(statistics)
+Constant_function	requiresConcept	Function_(mathematics)
+Artificial_neural_network	requiresConcept	Machine_learning
+mit_6.637	requiresCourse	mit_6.003
+Shock_wave	requiresConcept	Energy
+Artificial_neural_network	inDomain	DataMining
+stanford_CS 243	requiresCourse	stanford_CS 103
+Eccentricity_(mathematics)	requiresConcept	Curve
+Zero_(complex_analysis)	inDomain	Precalculus
+stanford_CS 131	offeredBy	stanford
+Software_engineering	inDomain	CS
+Pushdown_automaton	inDomain	CS
+Secant_line	requiresConcept	Geometry
+Asymptote	requiresConcept	Line_(geometry)
+psu_CSE 552	requiresCourse	psu_CMPSC 451
+System_of_linear_equations	inDomain	Precalculus
+Multi-core_processor	requiresConcept	Central_processing_unit
+Inverse_function	inDomain	Precalculus
+cmu_15-381	requiresCourse	cmu_15-211
+Inverse_trigonometric_functions	requiresConcept	Inverse_function
+mit_6.101	offeredBy	mit
+maryland_CMSC 666	offeredBy	maryland
+Standing_wave	requiresConcept	Interference_(wave_propagation)
+Semantics	inDomain	CS
+Parallelogram	inDomain	Geometry
+Random_forest	requiresConcept	Joint_probability_distribution
+Addition	requiresConcept	Arithmetic
+caltech_CS 4	requiresCourse	caltech_CS 1
+Rotation_(mathematics)	requiresConcept	Symmetry
+mit_6.839	requiresCourse	mit_6.005
+Angle_bisector_theorem	requiresConcept	Polygon
+Self-similarity	inDomain	Geometry
+Star_polygon	requiresConcept	Line_segment
+Index_(database)	inDomain	CS
+Complex_conjugate	requiresConcept	Number
+Square	requiresConcept	Line_segment
+Work_(physics)	inDomain	Physics
+mit_6.02	requiresCourse	mit_6.01
+Programming_language	inDomain	CS
+Solution_of_triangles	requiresConcept	Triangle
+Spherical_law_of_cosines	requiresConcept	Mathematics
+Computability	requiresConcept	Computer_science
+Intensity_(physics)	requiresConcept	Power_(physics)
+Equilateral_triangle	requiresConcept	Geometry
+SQL	inDomain	CS
+Law_of_sines	requiresConcept	Geometry
+Equation_solving	requiresConcept	Mathematics
+stanford_CS 224N	requiresCourse	stanford_CS 221
+Cone	requiresConcept	Curve
+mit_6.002	offeredBy	mit
+Polynomial_long_division	requiresConcept	Number
+Public-key_cryptography	requiresConcept	Algorithm
+Motion_graphs_and_derivatives	requiresConcept	Displacement_(vector)
+Level_of_measurement	requiresConcept	Arithmetic_mean
+Nonlinear_system	inDomain	CS
+Concurrency_(computer_science)	inDomain	CS
+Tessellation	requiresConcept	Plane_(geometry)
+Multiplicative_inverse	inDomain	Precalculus
+Line_segment	inDomain	Precalculus
+cmu_15-313	requiresCourse	cmu_15-214
+iowa_CS:3330	requiresCourse	iowa_CS:2230
+Naive_Bayes_classifier	requiresConcept	Conditional_probability
+Logic	inDomain	CS
+Matrix_multiplication	requiresConcept	Mathematics
+Trigonometric_functions	requiresConcept	Edge_(geometry)
+caltech_CS 153	offeredBy	caltech
+Extended_real_number_line	requiresConcept	Mathematics
+Transverse_wave	requiresConcept	Physics
+msu_CSE 476	requiresCourse	msu_CSE 320
+Strength_of_materials	requiresConcept	Physics
+illinois_CS 433	requiresCourse	illinois_CS 233
+Total_internal_reflection	requiresConcept	Reflection_(physics)
+Polyhedron	requiresConcept	Vertex_(geometry)
+mit_6.453	offeredBy	mit
+maryland_CMSC 412	offeredBy	maryland
+Web_browser	requiresConcept	Computer
+Electric_potential	requiresConcept	Electric_field
+Unit_circle	requiresConcept	Mathematics
+Division_by_zero	requiresConcept	Arithmetic
+Machine_learning	requiresConcept	Computational_science
+mit_6.440	offeredBy	mit
+Cartesian_coordinate_system	requiresConcept	Perpendicular
+Web_browser	inDomain	CS
+illinois_CS 583	offeredBy	illinois
+Function_composition	requiresConcept	Mathematics
+Interval_(mathematics)	inDomain	Precalculus
+Stochastic	requiresConcept	Probability_theory
+Decision_tree_learning	inDomain	DataMining
+AdaBoost	requiresConcept	Machine_learning
+Emission_spectrum	requiresConcept	Wavelength
+Linear_system	inDomain	CS
+Single-linkage_clustering	requiresConcept	Standard_deviation
+cmu_15-451	requiresCourse	cmu_15-251
+Sampling_(statistics)	requiresConcept	Statistical_population
+Hash_table	requiresConcept	Best,_worst_and_average_case
+mit_6.839	offeredBy	mit
+Sphere	requiresConcept	Geometry
+Undecidable_problem	requiresConcept	Algorithm
+Computer_programming	requiresConcept	Computational_science
+caltech_CS 176	requiresCourse	caltech_CS/CNS 171
+stanford_CS 243	offeredBy	stanford
+CPU_cache	requiresConcept	Central_processing_unit
+Arithmetic_mean	inDomain	DataMining
+Emission_spectrum	requiresConcept	Wave
+Hidden_Markov_model	requiresConcept	Dynamic_programming
+stanford_CS 106X	offeredBy	stanford
+Pipeline_(computing)	inDomain	CS
+Level_of_measurement	requiresConcept	Standard_deviation
+Cryptography	requiresConcept	Number_theory
+Pruning_(decision_trees)	requiresConcept	Decision_tree_learning
+illinois_CS 548	requiresCourse	illinois_CS 440
+Newton's_method	requiresConcept	Approximation
+Context-free_grammar	requiresConcept	String_(computer_science)
+Focus_(geometry)	inDomain	Precalculus
+caltech_CS 124	requiresCourse	caltech_CS 24
+illinois_CS 519	offeredBy	illinois
+Intensity_(physics)	requiresConcept	Force
+Total_internal_reflection	requiresConcept	Angle_of_incidence
+psu_CMPSC 442	offeredBy	psu
+Web_server	inDomain	CS
+Potential_energy	requiresConcept	Position_(vector)
+mit_6.864	offeredBy	mit
+Sufficient_statistic	requiresConcept	Random_variable
+Information_assurance	inDomain	CS
+Numerical_analysis	inDomain	CS
+Partial_fraction_decomposition	requiresConcept	Arithmetic
+3D_modeling	inDomain	CS
+mit_6.141	offeredBy	mit
+Software_testing	inDomain	CS
+Parametric_polymorphism	requiresConcept	Variable_(computer_science)
+mit_6.777	requiresCourse	mit_6.003
+Free_fall	requiresConcept	Mass
+Robotics	requiresConcept	Mechanical_engineering
+Star_polygon	requiresConcept	Vertex_(geometry)
+Gravity_of_Earth	requiresConcept	Mass
+Eccentricity_(mathematics)	requiresConcept	Circle
+mit_6.344	requiresCourse	mit_6.041
+P_versus_NP_problem	requiresConcept	Computer_science
+Snell's_law	requiresConcept	Wave
+Prism_(geometry)	requiresConcept	Parallel_(geometry)
+Sound	inDomain	Physics
+Photoelectric_effect	requiresConcept	Energy
+illinois_CS 460	requiresCourse	illinois_CS 461
+Parametric_equation	requiresConcept	Mathematics
+Doppler_effect	requiresConcept	Velocity
+Poisson_regression	requiresConcept	Likelihood_function
+Program_analysis	requiresConcept	Computer_science
+Computer_graphics	inDomain	CS
+Summation	requiresConcept	Mathematics
+Reflection_(mathematics)	requiresConcept	Line_(geometry)
+Heptagon	requiresConcept	Line_segment
+maryland_CMSC 666	requiresCourse	maryland_CMSC 466
+iowa_CS:2620	requiresCourse	iowa_CS:2110
+Absorption_spectroscopy	requiresConcept	Wave
+System_of_linear_equations	requiresConcept	Equation
+Boosting_(machine_learning)	requiresConcept	Joint_probability_distribution
+Markov_process	requiresConcept	Probability_theory
+Gravitational_field	requiresConcept	Force
+mit_6.846	requiresCourse	mit_6.004
+Scalar_multiplication	requiresConcept	Mathematics
+Differential_equation	requiresConcept	Equation
+illinois_CS 522	offeredBy	illinois
+System_of_linear_equations	requiresConcept	Line_(geometry)
+psu_CSE 532	requiresCourse	psu_CSE 530
+Quadratic_function	requiresConcept	Mathematics
+Synthetic_division	requiresConcept	Arithmetic
+msu_CSE 498	requiresCourse	msu_CSE 484
+Degree_(angle)	requiresConcept	Angle
+Binary_logarithm	requiresConcept	Base_(exponentiation)
+Midpoint	requiresConcept	Point_(geometry)
+mit_6.866	requiresCourse	mit_6.003
+Fuzzy_clustering	inDomain	DataMining
+Mechanical_energy	inDomain	Physics
+Differential_equation	inDomain	CS
+Assembly_language	requiresConcept	Computer
+Programming_language	requiresConcept	Computability
+stanford_CS 265	requiresCourse	stanford_CS 161
+Skew_lines	inDomain	Geometry
+illinois_CS 477	offeredBy	illinois
+Random_forest	requiresConcept	Bootstrapping_(statistics)
+Natural_language_processing	requiresConcept	Graph_theory
+Computer_animation	requiresConcept	Ray_tracing_(graphics)
+Natural_language_processing	inDomain	CS
+Product_(mathematics)	inDomain	Precalculus
+Sine_wave	requiresConcept	Line_(geometry)
+Halting_problem	requiresConcept	Turing_machine
+Arithmetic	inDomain	CS
+Isosceles_triangle	requiresConcept	Polygon
+Kernel_(computing)	requiresConcept	Operating_system
+Pattern_recognition	inDomain	CS
+Queue_(data_structure)	inDomain	CS
+Vertical_line_test	requiresConcept	Geometry
+Hidden_Markov_model	requiresConcept	Probability
+Isosceles_triangle	requiresConcept	Geometry
+caltech_CS 11	requiresCourse	caltech_CS 1
+Binary_logarithm	requiresConcept	Mathematics
+Routing	requiresConcept	Computer_network
+Deformation_(engineering)	requiresConcept	Force
+Extended_real_number_line	requiresConcept	Number
+stanford_CS 194H	offeredBy	stanford
+ML_(programming_language)	inDomain	CS
+Spectral_clustering	requiresConcept	Cluster_analysis
+Programming_paradigm	requiresConcept	Programming_language
+Game_theory	requiresConcept	Mathematical_model
+Arithmetic_mean	requiresConcept	Mathematics
+Specular_reflection	inDomain	Physics
+Fundamental_theorem_of_algebra	requiresConcept	Addition
+Factorization	requiresConcept	Arithmetic
+Likelihood_function	inDomain	DataMining
+Even_and_odd_functions	requiresConcept	Function_(mathematics)
+psu_CSE 552	requiresCourse	psu_CMPSC 456
+mit_6.503	requiresCourse	mit_6.046
+Randomization	inDomain	CS
+Database_management_system	requiresConcept	Database
+Machine_learning	requiresConcept	Computer_science
+Inference	requiresConcept	Probability
+Ray_(optics)	requiresConcept	Light
+Binomial	requiresConcept	Mathematics
+Reflection_(physics)	inDomain	Physics
+Perpendicular	requiresConcept	Line_(geometry)
+Binomial_theorem	requiresConcept	Arithmetic
+Eccentricity_(mathematics)	requiresConcept	Conic_section
+Sufficient_statistic	requiresConcept	Data
+Empty_sum	requiresConcept	Arithmetic
+mit_6.267	requiresCourse	mit_6.041
+mit_6.874	offeredBy	mit
+Relational_algebra	inDomain	CS
+Bayesian_network	requiresConcept	Random_variable
+mit_6.061	offeredBy	mit
+Energy_level	requiresConcept	Energy
+Computer_simulation	requiresConcept	Computer_science
+stanford_CS 149	offeredBy	stanford
+Algorithm	requiresConcept	Combinatorics
+mit_6.522	requiresCourse	mit_6.021
+String_searching_algorithm	requiresConcept	Computer_science
+mit_6.256	requiresCourse	mit_6.251
+Torque	requiresConcept	Lever
+stanford_CS 161	requiresCourse	stanford_CS 103
+Mechanical_energy	requiresConcept	Kinetic_energy
+Elastic_collision	requiresConcept	Mass
+Projectile_motion	requiresConcept	Physics
+Acceleration	requiresConcept	Speed
+Boosting_(machine_learning)	inDomain	DataMining
+NP_(complexity)	requiresConcept	Turing_machine
+purdue_CS 55500	offeredBy	purdue
+Cryptography	requiresConcept	Algorithm
+Central_processing_unit	requiresConcept	Computer
+Machine_translation	requiresConcept	Artificial_intelligence
+stanford_CS 154	requiresCourse	stanford_CS 103
+illinois_CS 445	offeredBy	illinois
+Message_Passing_Interface	requiresConcept	Inter-process_communication
+Hyperplane	inDomain	DataMining
+Quadrant_(plane_geometry)	inDomain	Precalculus
+Information_theory	inDomain	CS
+psu_CMPSC 402	offeredBy	psu
+Network_security	requiresConcept	Security
+Motion_graphs_and_derivatives	requiresConcept	Velocity
+stanford_CS 316	offeredBy	stanford
+stanford_CS 1C	offeredBy	stanford
+Decision_tree_learning	requiresConcept	Joint_probability_distribution
+Differential_equation	inDomain	Precalculus
+stanford_CS 275	offeredBy	stanford
+Electric_potential	requiresConcept	Position_(vector)
+Database_system	requiresConcept	Database
+Parallelogram	requiresConcept	Parallel_(geometry)
+mit_6.345	requiresCourse	mit_6.003
+Algebraic_expression	requiresConcept	Arithmetic
+maryland_CMSC 106	offeredBy	maryland
+Parsing	requiresConcept	Programming_language
+mit_6.033	offeredBy	mit
+Tangent	requiresConcept	Point_(geometry)
+Exponential_growth	requiresConcept	Mathematics
+Nonagon	requiresConcept	Geometry
+Relational_database	requiresConcept	Computer_programming
+Line–line_intersection	requiresConcept	Geometry
+Computer_animation	inDomain	CS
+Query_optimization	requiresConcept	Relational_database
+Electric_field	requiresConcept	Energy
+psu_CSE 544	requiresCourse	psu_CSE 543
+illinois_CS 446	requiresCourse	illinois_CS 440
+Integral	inDomain	CS
+maryland_CMSC 466	offeredBy	maryland
+Computer_programming	requiresConcept	Data_structure
+Data_type	inDomain	CS
+mit_6.630	offeredBy	mit
+Vector_(mathematics_and_physics)	inDomain	Precalculus
+Algebraic_operation	requiresConcept	Number
+Computer_programming	requiresConcept	Arithmetic
+Polyhedron	inDomain	Geometry
+User_interface	inDomain	CS
+Parametric_equation	inDomain	Precalculus
+Elastic_collision	requiresConcept	Motion_(physics)
+Simultaneous_equations	inDomain	Precalculus
+Minor_(linear_algebra)	inDomain	Precalculus
+Line_(geometry)	requiresConcept	Geometry
+Poisson_regression	requiresConcept	Regression_analysis
+Identity_matrix	requiresConcept	Matrix_(mathematics)
+Maximum_likelihood	requiresConcept	Conditional_probability_distribution
+Polyhedron	requiresConcept	Angle
+iowa_CS:3910	requiresCourse	iowa_CS:2620
+mit_6.673	requiresCourse	mit_6.013
+mit_6.905	requiresCourse	mit_6.034
+Standing_wave	requiresConcept	Wave
+Congruence_(geometry)	requiresConcept	Angle
+Binomial	requiresConcept	Integer
+msu_CSE 480	requiresCourse	msu_CSE 331
+mit_6.856	requiresCourse	mit_6.854
+List_of_undecidable_problems	requiresConcept	Computational_problem
+mit_6.801	offeredBy	mit
+Distributed_computing	requiresConcept	Computer_programming
+Software_development	requiresConcept	Computer_science
+Lever	inDomain	Physics
+Computational_learning_theory	requiresConcept	Probability
+msu_CSE 498	requiresCourse	msu_CSE 335
+Computer	requiresConcept	Arithmetic
+Graphical_model	requiresConcept	Machine_learning
+Conditional_probability_distribution	requiresConcept	Probability_density_function
+illinois_CS 465	offeredBy	illinois
+Clustering_high-dimensional_data	requiresConcept	Cluster_analysis
+Exponential_growth	requiresConcept	Exponential_function
+maryland_CMSC 411	requiresCourse	maryland_CMSC 330
+illinois_CS 424	offeredBy	illinois
+caltech_CS 38	requiresCourse	caltech_Ma/CS 6
+mit_6.932	offeredBy	mit
+Cartesian_coordinate_system	requiresConcept	Number
+Clustering_high-dimensional_data	requiresConcept	Standard_deviation
+Poisson_regression	requiresConcept	Conditional_probability
+Compiler	requiresConcept	Assembly_language
+mit_6.012	offeredBy	mit
+mit_6.857	requiresCourse	mit_6.033
+Color	inDomain	Physics
+Internet_Protocol_Suite	requiresConcept	Computer_network
+Parallel_(geometry)	requiresConcept	Geometry
+Gravitational_field	requiresConcept	Distance
+Expectation–maximization_algorithm	inDomain	DataMining
+cmu_15-351	requiresCourse	cmu_15-122
+mit_6.431	offeredBy	mit
+Statistical_significance	requiresConcept	Null_hypothesis
+Nonagon	requiresConcept	Line_segment
+Type_system	requiresConcept	Programming_language
+Midpoint	requiresConcept	Line_(geometry)
+Semidefinite_programming	inDomain	CS
+Abstract_data_type	requiresConcept	Integer
+Robotics	requiresConcept	Kinematics
+Feedforward_neural_network	requiresConcept	Joint_probability_distribution
+Combinational_logic	inDomain	CS
+Slope	requiresConcept	Point_(geometry)
+Intensity_(physics)	requiresConcept	Physics
+cmu_15-210	requiresCourse	cmu_15-150
+cmu_15-323	offeredBy	cmu
+Software_testing	requiresConcept	Programming_language
+Finite_difference	requiresConcept	Boundary_value_problem
+Lexical_semantics	inDomain	CS
+Cryptography	requiresConcept	Modular_arithmetic
+Analysis_of_algorithms	requiresConcept	Computation
+mit_6.005	requiresCourse	mit_6.01
+Cartesian_coordinate_system	requiresConcept	Two-dimensional_space
+Data_mining	requiresConcept	Data
+mit_6.241	requiresCourse	mit_6.003
+Transaction_processing	inDomain	CS
+Computer_software	inDomain	CS
+Machine_learning	requiresConcept	Graph_theory
+Visualization_(computer_graphics)	requiresConcept	Geometry
+purdue_CS 63600	requiresCourse	purdue_CS 50300
+Gradient_descent	requiresConcept	Algorithm
+stanford_CS 448Z	requiresCourse	stanford_CS 248
+Electromagnetic_spectrum	requiresConcept	Magnetic_field
+Triangle_inequality	requiresConcept	Line_segment
+maryland_CMSC 436	offeredBy	maryland
+Gravitational_field	requiresConcept	Gravity
+Gravity_of_Earth	requiresConcept	Euclidean_vector
+Machine_learning	inDomain	DataMining
+Degree_of_a_polynomial	requiresConcept	Mathematics
+Pythagorean_theorem	requiresConcept	Right_angle
+Social_network	inDomain	CS
+Communications_protocol	requiresConcept	Communication
+Data_mining	requiresConcept	Outlier
+Circular_sector	inDomain	Precalculus
+Work_(physics)	requiresConcept	Position_(vector)
+Special_right_triangles	requiresConcept	Right_triangle
+Statistical_significance	requiresConcept	Statistical_population
+Randomized_algorithm	requiresConcept	Introduction_to_Algorithms
+Summation	requiresConcept	Addition
+Data_mining	requiresConcept	Arithmetic_mean
+Curve	requiresConcept	Line_(geometry)
+Gravitational_field	requiresConcept	Mass
+Solution_of_triangles	requiresConcept	Line_(geometry)
+caltech_CS 123	requiresCourse	caltech_CS 122
+Linear_programming	requiresConcept	Algorithm
+caltech_CS 123	offeredBy	caltech
+mit_6.845	offeredBy	mit
+mit_6.814	requiresCourse	mit_6.046
+Electric_field	inDomain	Physics
+stanford_CS 110	offeredBy	stanford
+Inter-process_communication	requiresConcept	Operating_system
+cmu_15-322	offeredBy	cmu
+Natural_language	inDomain	CS
+Limit_of_a_function	requiresConcept	Limit_(mathematics)
+illinois_CS 533	offeredBy	illinois
+Computer_graphics	requiresConcept	Geometry
+Program_optimization	requiresConcept	Algorithm
+Autonomous_robot	requiresConcept	Robotics
+Computational_geometry	requiresConcept	Computer_graphics
+Kite_(geometry)	requiresConcept	Line_segment
+Combinatorics	requiresConcept	Algebra
+Computer_graphics	requiresConcept	Graphics
+Algebraic_equation	requiresConcept	Equation
+Inverse_trigonometric_functions	requiresConcept	Function_(mathematics)
+msu_CSE 320	requiresCourse	msu_CSE 260
+Knowledge_representation_and_reasoning	requiresConcept	Logic
+mit_6.341	offeredBy	mit
+msu_CSE 320	requiresCourse	msu_CSE 232
+Application_programming_interface	requiresConcept	Computer_programming
+Pythagorean_theorem	inDomain	Geometry
+Complexity_class	requiresConcept	Computational_complexity_theory
+Java_(programming_language)	requiresConcept	Data_structure
+MATLAB	inDomain	CS
+Division_(mathematics)	requiresConcept	Mathematics
+Trigonometric_substitution	requiresConcept	Mathematics
+illinois_CS 574	requiresCourse	illinois_CS 473
+Tangent	requiresConcept	Line_segment
+Rhombus	requiresConcept	Line_(geometry)
+Single-linkage_clustering	inDomain	DataMining
+Plane_curve	requiresConcept	Plane_(geometry)
+Higher-order_function	inDomain	CS
+maryland_CMSC 725	requiresCourse	maryland_CMSC 420
+Injective_function	requiresConcept	Mathematics
+Statistical_significance	requiresConcept	Sample_(statistics)
+psu_CMPSC 438	requiresCourse	psu_CMPSC 312
+iowa_CS:5610	requiresCourse	iowa_CS:3620
+Midpoint	requiresConcept	Geometry
+Field_(physics)	inDomain	Physics
+mit_6.175	offeredBy	mit
+caltech_CS 2	offeredBy	caltech
+Edge	inDomain	Precalculus
+Dynamic_memory_allocation	requiresConcept	Array_data_structure
+maryland_CMSC 421	offeredBy	maryland
+Computer_animation	requiresConcept	Image
+cmu_15-346	requiresCourse	cmu_15-213
+Control_flow	requiresConcept	Computer
+stanford_CS 262	offeredBy	stanford
+mit_6.730	offeredBy	mit
+Linear_equation	requiresConcept	Mathematics
+Collinearity	requiresConcept	Line_(geometry)
+Line_segment	requiresConcept	Line_(geometry)
+Perl	requiresConcept	Compiler
+Recursion_(computer_science)	requiresConcept	Algorithm
+Determinant	inDomain	Precalculus
+Angle_bisector_theorem	requiresConcept	Point_(geometry)
+cmu_15-383	requiresCourse	cmu_15-122
+Predicate_logic	inDomain	CS
+princeton_COS  318	requiresCourse	princeton_COS  217
+3D_modeling	requiresConcept	Algorithm
+maryland_CMSC 330	requiresCourse	maryland_CMSC 216
+maryland_CMSC 725	requiresCourse	maryland_CMSC 424
+F1_score	requiresConcept	Standard_deviation
+Rhombus	requiresConcept	Point_(geometry)
+stanford_CS 221	requiresCourse	stanford_CS 106X
+Hidden_Markov_model	inDomain	CS
+psu_CMPSC 455	offeredBy	psu
+stanford_CS 244	requiresCourse	stanford_CS 144
+Parallel_computing	requiresConcept	Shared_memory
+purdue_CS 61400	offeredBy	purdue
+Decision_tree	requiresConcept	Conditional_probability
+illinois_CS 463	requiresCourse	illinois_CS 461
+Fuzzy_clustering	requiresConcept	Arithmetic_mean
+illinois_CS 411	offeredBy	illinois
+Memory_management	inDomain	CS
+Acceleration	requiresConcept	Motion_(physics)
+Two-dimensional_space	requiresConcept	Geometry
+Exponentiation	inDomain	Precalculus
+Synthetic_division	requiresConcept	Division_(mathematics)
+Ordinary_differential_equation	requiresConcept	Mathematics
+Design_of_experiments	inDomain	CS
+Pythagorean_trigonometric_identity	requiresConcept	Pythagorean_theorem
+Mixture_model	inDomain	DataMining
+maryland_CMSC 456	offeredBy	maryland
+Dielectric	requiresConcept	Electric_current
+Algorithm_design	inDomain	CS
+mit_6.302	offeredBy	mit
+Magnet	inDomain	Physics
+maryland_CMSC 131	offeredBy	maryland
+Zero_of_a_function	requiresConcept	Function_(mathematics)
+msu_CSE 498	requiresCourse	msu_CSE 450
+Rotational_symmetry	requiresConcept	Point_(geometry)
+Scalar_multiplication	inDomain	Physics
+Complexity	requiresConcept	Algorithm
+msu_CSE 498	requiresCourse	msu_CSE 473
+Statistical_inference	inDomain	CS
+Exterior_angle_theorem	requiresConcept	Internal_and_external_angle
+purdue_CS 65500	offeredBy	purdue
+Equilateral_triangle	requiresConcept	Line_(geometry)
+Degree_of_a_polynomial	requiresConcept	Polynomial
+C_(programming_language)	requiresConcept	Computer_programming
+Cross_section_(geometry)	requiresConcept	Plane_(geometry)
+cmu_15-440	requiresCourse	cmu_15-213
+illinois_CS 477	requiresCourse	illinois_CS 225
+Electromagnetic_radiation	requiresConcept	Magnetic_field
+Inverse_element	requiresConcept	Sign_(mathematics)
+Recurrence_relation	inDomain	CS
+Single-linkage_clustering	requiresConcept	Correlation_and_dependence
+mit_6.905	offeredBy	mit
+Student's_t-test	requiresConcept	Confidence_interval
+mit_6.945	offeredBy	mit
+Mechanical_energy	requiresConcept	Work_(physics)
+maryland_CMSC 723	requiresCourse	maryland_CMSC 421
+mit_6.552	requiresCourse	mit_6.003
+Logarithm	requiresConcept	Base_(exponentiation)
+stanford_CS 549	requiresCourse	stanford_CS 147
+Microprocessor	inDomain	CS
+Electrostatics	requiresConcept	Energy
+Vector_processor	requiresConcept	Parallel_computing
+Simple_harmonic_motion	requiresConcept	Force
+illinois_CS 241	offeredBy	illinois
+Insulator_(electricity)	inDomain	Physics
+Polar_coordinate_system	requiresConcept	Mathematics
+mit_6.728	requiresCourse	mit_6.003
+Information_theory	requiresConcept	Random_variable
+Computational_complexity_theory	requiresConcept	Mathematics
+Mobile_device	inDomain	CS
+Snell's_law	inDomain	Physics
+Polygon	requiresConcept	Geometry
+Backpropagation	requiresConcept	Artificial_neural_network
+Kite_(geometry)	requiresConcept	Point_(geometry)
+Cluster_analysis	requiresConcept	Arithmetic_mean
+Predicate_logic	requiresConcept	Foundations_of_mathematics
+Inverse_function	requiresConcept	Mathematics
+mit_6.438	offeredBy	mit
+stanford_CS 227B	offeredBy	stanford
+Monotonic_function	inDomain	Precalculus
+Robotics	requiresConcept	Speech_recognition
+Virtual_reality	requiresConcept	Interactivity
+Fast_Fourier_transform	requiresConcept	Signal_processing
+Linked_list	requiresConcept	Computer_science
+maryland_CMSC 426	offeredBy	maryland
+Formal_language	requiresConcept	Logic
+stanford_CS 181	offeredBy	stanford
+psu_CMPSC 456	requiresCourse	psu_CMPSC 455
+Computer_multitasking	inDomain	CS
+Mixture_model	requiresConcept	Cluster_analysis
+Inertial_frame_of_reference	requiresConcept	Motion_(physics)
+Rarefaction	inDomain	Physics
+Relational_database	requiresConcept	Relational_model
+Factorization	requiresConcept	Mathematics
+Reflection_(physics)	requiresConcept	Light
+stanford_CS 193P	offeredBy	stanford
+Turing_machine	requiresConcept	Theory_of_computation
+Naive_Bayes_classifier	requiresConcept	Maximum_likelihood
+Rotation_(mathematics)	requiresConcept	Line_(geometry)
+Database	requiresConcept	Computer_science
+Le_Sage's_theory_of_gravitation	requiresConcept	Force
+Conditional_probability	inDomain	DataMining
+Object-oriented_programming	requiresConcept	Data
+Kinetic_energy	inDomain	Physics
+C++	requiresConcept	Floating_point
+Computer_animation	requiresConcept	Rendering_(computer_graphics)
+Gravity_of_Earth	requiresConcept	Speed
+mit_6.851	requiresCourse	mit_6.046
+Rectangle	requiresConcept	Quadrilateral
+psu_CSE 537	offeredBy	psu
+stanford_CS 106A	offeredBy	stanford
+Optical_microscope	inDomain	Physics
+mit_6.262	requiresCourse	mit_6.431
+Concurrency_control	requiresConcept	Database_management_system
+Robotics	requiresConcept	Analysis_of_algorithms
+Doppler_effect	requiresConcept	Wavelength
+maryland_CMSC 435	requiresCourse	maryland_CMSC 433
+Velocity	requiresConcept	Motion_(physics)
+Bisection	requiresConcept	Geometry
+Microcode	inDomain	CS
+psu_CMPSC 311	offeredBy	psu
+Quadratic_equation	requiresConcept	Number
+Real_line	requiresConcept	Number
+Data_mining	requiresConcept	Algorithm
+Rotation_(mathematics)	requiresConcept	Geometry
+Cryptography	requiresConcept	Computer_science
+Database_design	requiresConcept	Relational_database
+Pushdown_automaton	requiresConcept	Finite-state_machine
+Interference_(wave_propagation)	requiresConcept	Frequency
+Expectation–maximization_algorithm	requiresConcept	Probability_density_function
+Naive_Bayes_classifier	requiresConcept	Machine_learning
+Pythagorean_trigonometric_identity	requiresConcept	Trigonometric_functions
+Statistical_population	inDomain	DataMining
+Exterior_angle_theorem	requiresConcept	Angle
+Algebra	requiresConcept	Arithmetic
+Naive_Bayes_classifier	requiresConcept	Probability_density_function
+msu_CSE 410	offeredBy	msu
+Triangle_inequality	requiresConcept	Vertex_(geometry)
+Inverse_trigonometric_functions	requiresConcept	Geometry
+Star_polygon	inDomain	Geometry
+mit_6.046	offeredBy	mit
+stanford_CS 348A	requiresCourse	stanford_CS 248
+Hexagon	requiresConcept	Vertex_(geometry)
+mit_6.552	offeredBy	mit
+Artificial_intelligence	requiresConcept	Numerical_analysis
+princeton_COS  597B	requiresCourse	princeton_COS  226
+illinois_CS 440	requiresCourse	illinois_CS 225
+Le_Sage's_theory_of_gravitation	inDomain	Physics
+Interquartile_range	requiresConcept	Statistical_dispersion
+Cubic_function	inDomain	Precalculus
+Automata_theory	inDomain	CS
+B-tree	requiresConcept	Data_structure
+Statistical_hypothesis_testing	requiresConcept	Statistical_inference
+msu_CSE 425	offeredBy	msu
+Convex_polygon	requiresConcept	Vertex_(geometry)
+mit_6.047	requiresCourse	mit_6.006
+Database_management_system	inDomain	CS
+Electromagnetic_spectrum	requiresConcept	Field_(physics)
+Isosceles_triangle	requiresConcept	Vertex_(geometry)
+Lisp_(programming_language)	inDomain	CS
+Multiplicative_inverse	requiresConcept	Multiplication
+Array_data_structure	inDomain	CS
+Descriptive_statistics	inDomain	DataMining
+stanford_CS 224U	requiresCourse	stanford_CS 221

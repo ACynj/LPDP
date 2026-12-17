@@ -1,0 +1,51 @@
+$ /usr/bin/python3 13_selection_gain.py 4
+[edu_dm] instances 30
+[edu_geo] instances 28
+[edu_phy] instances 27
+[edu_pre] instances 29
+[edu_course] instances 27
+[edu_course_tc] instances 29
+[onet_job] instances 30
+[onet_job35] instances 30
+[esco_job] instances 30
+
+all: 260 instances (9 graphs) | mean expected gain +0.0303, mean realized gain +0.0426 | LPDP above the random mean 81, below 24, equal 155 | above all random runs 1 | graphs with a positive mean 9/9 | instance-level Wilcoxon p=0.0000 | random runs below LPDP 4693, above 1416; pooled binomial test p=0
+no_room: 134 instances (9 graphs) | mean expected gain +0.0000, mean realized gain +0.0014 | LPDP above the random mean 1, below 0, equal 133 | above all random runs 0 | graphs with a positive mean 1/9 | instance-level Wilcoxon p=nan | random runs below LPDP 56, above 0; pooled binomial test p=2.78e-17
+effective: 126 instances (9 graphs) | mean expected gain +0.0625, mean realized gain +0.0865 | LPDP above the random mean 80, below 24, equal 22 | above all random runs 1 | graphs with a positive mean 9/9 | instance-level Wilcoxon p=0.0000 | random runs below LPDP 4637, above 1416; pooled binomial test p=0
+  effective class: mean realized gain +0.0865; bootstrap 95% CI with the graph as the cluster [+0.0639, +0.1015]
+  Spearman correlation between expected and realized gain in the effective class: SignificanceResult(statistic=np.float64(0.09661855868621953), pvalue=np.float64(0.2818145209927542))
+no_diff: 0 instances
+
+effective_pred_0.00_0.10: 114 instances (9 graphs) | mean expected gain +0.0559, mean realized gain +0.0820 | LPDP above the random mean 72, below 20, equal 22 | above all random runs 0 | graphs with a positive mean 9/9 | instance-level Wilcoxon p=0.0000 | random runs below LPDP 4046, above 1194; pooled binomial test p=0
+effective_pred_0.10_0.20: 12 instances (2 graphs) | mean expected gain +0.1252, mean realized gain +0.1298 | LPDP above the random mean 8, below 4, equal 0 | above all random runs 1 | graphs with a positive mean 2/2 | instance-level Wilcoxon p=0.1099 | random runs below LPDP 591, above 222; pooled binomial test p=1.86e-39
+effective_pred_0.20_0.30: 0 instances
+effective_pred_0.30_1.00: 0 instances
+
+effective_without_edu_course: 118 instances (8 graphs) | mean expected gain +0.0639, mean realized gain +0.0907 | LPDP above the random mean 77, below 23, equal 18 | above all random runs 1 | graphs with a positive mean 8/8 | instance-level Wilcoxon p=0.0000 | random runs below LPDP 4497, above 1339; pooled binomial test p=0
+effective_without_edu_course_tc: 107 instances (8 graphs) | mean expected gain +0.0672, mean realized gain +0.0855 | LPDP above the random mean 70, below 20, equal 17 | above all random runs 1 | graphs with a positive mean 8/8 | instance-level Wilcoxon p=0.0000 | random runs below LPDP 4005, above 1245; pooled binomial test p=0
+effective_without_edu_dm: 124 instances (8 graphs) | mean expected gain +0.0625, mean realized gain +0.0867 | LPDP above the random mean 79, below 23, equal 22 | above all random runs 1 | graphs with a positive mean 8/8 | instance-level Wilcoxon p=0.0000 | random runs below LPDP 4553, above 1370; pooled binomial test p=0
+effective_without_edu_geo: 124 instances (8 graphs) | mean expected gain +0.0633, mean realized gain +0.0857 | LPDP above the random mean 79, below 24, equal 21 | above all random runs 1 | graphs with a positive mean 8/8 | instance-level Wilcoxon p=0.0000 | random runs below LPDP 4557, above 1416; pooled binomial test p=0
+effective_without_edu_phy: 121 instances (8 graphs) | mean expected gain +0.0635, mean realized gain +0.0874 | LPDP above the random mean 77, below 24, equal 20 | above all random runs 1 | graphs with a positive mean 8/8 | instance-level Wilcoxon p=0.0000 | random runs below LPDP 4504, above 1404; pooled binomial test p=0
+effective_without_edu_pre: 119 instances (8 graphs) | mean expected gain +0.0635, mean realized gain +0.0899 | LPDP above the random mean 77, below 24, equal 18 | above all random runs 1 | graphs with a positive mean 8/8 | instance-level Wilcoxon p=0.0000 | random runs below LPDP 4558, above 1416; pooled binomial test p=0
+effective_without_esco_job: 101 instances (8 graphs) | mean expected gain +0.0655, mean realized gain +0.0785 | LPDP above the random mean 63, below 19, equal 19 | above all random runs 1 | graphs with a positive mean 8/8 | instance-level Wilcoxon p=0.0000 | random runs below LPDP 3499, above 1184; pooled binomial test p=6.93e-262
+effective_without_onet_job: 97 instances (8 graphs) | mean expected gain +0.0530, mean realized gain +0.0867 | LPDP above the random mean 59, below 17, equal 21 | above all random runs 0 | graphs with a positive mean 8/8 | instance-level Wilcoxon p=0.0000 | random runs below LPDP 3485, above 956; pooled binomial test p=0
+effective_without_onet_job35: 97 instances (8 graphs) | mean expected gain +0.0588, mean realized gain +0.0859 | LPDP above the random mean 59, below 18, equal 20 | above all random runs 1 | graphs with a positive mean 8/8 | instance-level Wilcoxon p=0.0000 | random runs below LPDP 3438, above 998; pooled binomial test p=2.19e-310
+
+edu_dm: 30 instances (1 graphs) | mean expected gain +0.0043, mean realized gain +0.0111 | LPDP above the random mean 2, below 1, equal 27 | above all random runs 0 | graphs with a positive mean 1/1 | instance-level Wilcoxon p=nan | random runs below LPDP 140, above 46; pooled binomial test p=3.11e-12
+  no room 28, no difference 0, effective 2
+edu_geo: 28 instances (1 graphs) | mean expected gain +0.0012, mean realized gain +0.0096 | LPDP above the random mean 1, below 0, equal 27 | above all random runs 0 | graphs with a positive mean 1/1 | instance-level Wilcoxon p=nan | random runs below LPDP 80, above 0; pooled binomial test p=1.65e-24
+  no room 26, no difference 0, effective 2
+edu_phy: 27 instances (1 graphs) | mean expected gain +0.0072, mean realized gain +0.0119 | LPDP above the random mean 3, below 0, equal 24 | above all random runs 0 | graphs with a positive mean 1/1 | instance-level Wilcoxon p=nan | random runs below LPDP 133, above 12; pooled binomial test p=5.56e-27
+  no room 22, no difference 0, effective 5
+edu_pre: 29 instances (1 graphs) | mean expected gain +0.0113, mean realized gain +0.0068 | LPDP above the random mean 3, below 0, equal 26 | above all random runs 0 | graphs with a positive mean 1/1 | instance-level Wilcoxon p=nan | random runs below LPDP 79, above 0; pooled binomial test p=3.31e-24
+  no room 22, no difference 0, effective 7
+edu_course: 27 instances (1 graphs) | mean expected gain +0.0124, mean realized gain +0.0071 | LPDP above the random mean 3, below 1, equal 23 | above all random runs 0 | graphs with a positive mean 1/1 | instance-level Wilcoxon p=nan | random runs below LPDP 140, above 77; pooled binomial test p=2.27e-05
+  no room 19, no difference 0, effective 8
+edu_course_tc: 29 instances (1 graphs) | mean expected gain +0.0237, mean realized gain +0.0603 | LPDP above the random mean 10, below 4, equal 15 | above all random runs 0 | graphs with a positive mean 1/1 | instance-level Wilcoxon p=0.0303 | random runs below LPDP 632, above 171; pooled binomial test p=6.88e-63
+  no room 10, no difference 0, effective 19
+onet_job: 30 instances (1 graphs) | mean expected gain +0.0912, mean realized gain +0.0829 | LPDP above the random mean 21, below 7, equal 2 | above all random runs 1 | graphs with a positive mean 1/1 | instance-level Wilcoxon p=0.0088 | random runs below LPDP 1152, above 460; pooled binomial test p=1.64e-68
+  no room 1, no difference 0, effective 29
+onet_job35: 30 instances (1 graphs) | mean expected gain +0.0725, mean realized gain +0.0856 | LPDP above the random mean 21, below 6, equal 3 | above all random runs 0 | graphs with a positive mean 1/1 | instance-level Wilcoxon p=0.0064 | random runs below LPDP 1199, above 418; pooled binomial test p=2.54e-87
+  no room 1, no difference 0, effective 29
+esco_job: 30 instances (1 graphs) | mean expected gain +0.0420, mean realized gain +0.0990 | LPDP above the random mean 17, below 5, equal 8 | above all random runs 0 | graphs with a positive mean 1/1 | instance-level Wilcoxon p=0.0022 | random runs below LPDP 1138, above 232; pooled binomial test p=1.18e-143
+  no room 5, no difference 0, effective 25
