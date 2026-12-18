@@ -4,7 +4,7 @@ This repository holds the code, the derived data and the result tables of the ar
 
 **Article:** Confidence-aware dynamic programming yields reliable learning paths on open-evolving knowledge graphs under semester capacity constraints
 
-**Authors:** Ling Zhu, Nengjie You, [third author to be confirmed], Guangyu Liu
+**Authors:** Ling Zhu, Nengjie You, Huilan Yuan, Guangyu Liu
 
 This archive contains the source code of the method (LPDP), of every baseline and of the robustness experiments, the derived data on which all experiments run, and the result tables from which the values reported in the article and in its Supplementary Tables were computed.
 
